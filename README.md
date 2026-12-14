@@ -1,4 +1,17 @@
-# 440 Lab
+# 440 Lab Plus（中文汉化与练耳增强版）
+
+> **开源致谢与许可声明**：本项目为衍生修改版本，**Based on [440 Lab](https://440lab.com/) by [Jason Parker](https://ꩰ.com/@north)**（原开源仓库：[`qwell/440lab`](https://github.com/qwell/440lab)）。本仓库完整保留并继续遵循 **[GNU General Public License v3.0 or later](LICENSE)** 与原作者在 [ATTRIBUTION.md](ATTRIBUTION.md) 中的署名要求。二次修改内容由当前仓库维护，不代表原作者的立场或背书。
+
+- 在线访问（GitHub Pages）：<https://qzlwoios.github.io/440lab-plus/>
+- 相对原版的主要修改：
+    1. 全站界面、乐理术语、设置提示与离线清单完成简体中文（`zh-CN`）本地化；
+    2. 为听音、音程、和弦训练接入 `GeneralUser-GS` 钢琴采样音色与 Web Audio 谐波钢琴合成音色；
+    3. 新增 `听音 → 连续听辨`（`#match/melody`）旋律听写训练（支持唱名/音名、调性参考建立调感、五声/自然大调/半音阶、固定 C 调与随机大调）；
+    4. 适配 GitHub Pages 子路径发布与自动部署工作流。
+
+---
+
+# 440 Lab (Original Upstream README)
 
 A small browser-based music and ear-training tool for MIDI playback and visualization, practicing absolute and relative pitch, intervals, intonation, tuning, rhythm, chord quality, and pitch memory using the Web Audio API.
 

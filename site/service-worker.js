@@ -1,4 +1,4 @@
-const CACHE_NAME = '440lab-v4-zh';
+const CACHE_NAME = '440lab-v5-zh';
 const UNCACHED_AUDIO_ASSET_PATTERN = /\.(?:mid|midi|sf2|sf3)(?:\.js)?$/iu;
 
 const APP_SHELL = [
