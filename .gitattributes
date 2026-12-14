@@ -1,0 +1,4 @@
+site/assets/vendor/** -whitespace linguist-vendored
+
+site/assets/soundfonts/**/*.sf2 binary
+site/assets/soundfonts/**/*.sf3 binary

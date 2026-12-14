@@ -1,0 +1,15 @@
+# Fuck off, AI
+AGENTS.md
+
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/sdks
+!.yarn/versions
+.pnp.cjs
+.pnp.loader.mjs
+
+.cache/
+
+**/*.sf2

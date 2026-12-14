@@ -1,0 +1,3841 @@
+<!doctype html>
+<html lang="zh-CN">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <meta name="language" content="zh-CN" />
+        <meta http-equiv="content-type" content="text/html" />
+        <meta name="robots" content="index,follow" />
+        <meta
+            name="description"
+            content="免费在线调音器、节拍器、MIDI 播放器与可视化工具、节奏与识谱练习、参考音发生器，以及音高、音程与和弦练耳训练。"
+        />
+        <link rel="canonical" href="https://440lab.com/" />
+
+        <link rel="manifest" href="manifest.webmanifest" />
+        <meta name="theme-color" content="#111111" />
+
+        <meta name="fediverse:creator" content="@north@ꩰ.com" />
+
+        <meta property="og:site_name" content="440 Lab" />
+        <meta
+            property="og:title"
+            content="440 Lab - 调音器、节拍器、MIDI 播放、节奏与练耳训练"
+        />
+        <meta
+            property="og:description"
+            content="免费音乐训练工具：调音器、MIDI 播放与可视化、节奏练习，以及音高、音准、音程与和弦练耳。"
+        />
+        <meta property="og:url" content="https://440lab.com/" />
+        <meta property="og:type" content="website" />
+        <meta property="og:locale" content="zh_CN" />
+        <meta
+            property="og:image"
+            content="https://440lab.com/assets/images/logo-dark-256x256.png"
+        />
+        <meta property="og:image:width" content="256" />
+        <meta property="og:image:height" content="256" />
+        <meta property="og:image:type" content="image/png" />
+        <meta property="og:image:alt" content="Jeltz 徽标" />
+
+        <meta name="twitter:card" content="summary" />
+        <meta
+            name="twitter:title"
+            content="440 Lab - 调音器、节拍器、MIDI 播放、节奏与练耳训练"
+        />
+        <meta
+            name="twitter:description"
+            content="免费音乐训练工具：调音器、MIDI 播放与可视化、节奏练习，以及音高、音准、音程与和弦练耳。"
+        />
+        <meta
+            name="twitter:image"
+            content="https://440lab.com/assets/images/logo-dark-256x256.png"
+        />
+        <meta name="twitter:image:alt" content="Jeltz 徽标" />
+
+        <title>440 Lab - 调音器、节拍器、MIDI 播放、节奏与练耳训练</title>
+
+        <link rel="stylesheet" href="assets/css/base.css" />
+        <link rel="stylesheet" href="assets/css/layout.css" />
+        <link rel="stylesheet" href="assets/css/controls.css" />
+        <link rel="stylesheet" href="assets/css/practice.css" />
+        <link rel="stylesheet" href="assets/css/tools.css" />
+        <link
+            rel="icon"
+            href="assets/images/logo-dark-32x32.png"
+            sizes="32x32"
+            media="(prefers-color-scheme: dark)"
+            type="image/png"
+        />
+        <link
+            rel="icon"
+            href="assets/images/logo-dark-128x128.png"
+            sizes="128x128"
+            media="(prefers-color-scheme: dark)"
+            type="image/png"
+        />
+        <link
+            rel="icon"
+            href="assets/images/logo-dark-192x192.png"
+            sizes="192x192"
+            media="(prefers-color-scheme: dark)"
+            type="image/png"
+        />
+        <link
+            rel="icon"
+            href="assets/images/logo-dark-256x256.png"
+            sizes="256x256"
+            media="(prefers-color-scheme: dark)"
+            type="image/png"
+        />
+        <link
+            rel="icon"
+            href="assets/images/logo-dark-512x512.png"
+            sizes="512x512"
+            media="(prefers-color-scheme: dark)"
+            type="image/png"
+        />
+        <link
+            rel="apple-touch-icon"
+            href="assets/images/logo-dark-192x192.png"
+        />
+
+        <script type="application/ld+json">
+            {
+                "@context": "https://schema.org",
+                "@graph": [
+                    {
+                        "@type": "WebSite",
+                        "@id": "https://440lab.com/#website",
+                        "url": "https://440lab.com/",
+                        "name": "440 Lab",
+                        "description": "免费在线调音器、节拍器、MIDI 播放器与可视化工具、节奏与识谱练习、参考音发生器，以及音高、音程与和弦练耳训练。",
+                        "publisher": {
+                            "@id": "https://440lab.com/#jeltz"
+                        },
+                        "datePublished": "2026-08-25",
+                        "dateModified": "2026-11-09"
+                    },
+                    {
+                        "@type": "WebPage",
+                        "@id": "https://440lab.com/#webpage",
+                        "url": "https://440lab.com/",
+                        "name": "440 Lab",
+                        "description": "免费在线调音器、节拍器、MIDI 播放器与可视化工具、节奏与识谱练习、参考音发生器，以及音高、音程与和弦练耳训练。",
+                        "isPartOf": {
+                            "@id": "https://440lab.com/#website"
+                        },
+                        "hasPart": [
+                            {
+                                "@id": "https://440lab.com/#tuner"
+                            },
+                            {
+                                "@id": "https://440lab.com/#rhythm"
+                            },
+                            {
+                                "@id": "https://440lab.com/#midi"
+                            },
+                            {
+                                "@id": "https://440lab.com/#pitch"
+                            },
+                            {
+                                "@id": "https://440lab.com/#match"
+                            },
+                            {
+                                "@id": "https://440lab.com/#interval"
+                            },
+                            {
+                                "@id": "https://440lab.com/#chord"
+                            },
+                            {
+                                "@id": "https://440lab.com/#about"
+                            }
+                        ],
+                        "mainEntity": {
+                            "@id": "https://440lab.com/#app"
+                        },
+                        "publisher": {
+                            "@id": "https://440lab.com/#jeltz"
+                        },
+                        "datePublished": "2026-08-25",
+                        "dateModified": "2026-11-09"
+                    },
+                    {
+                        "@type": "WebPageElement",
+                        "@id": "https://440lab.com/#tuner",
+                        "name": "调音",
+                        "description": "交互式调音器与参考音发生器，支持实时麦克风音高检测与音高历史曲线。",
+                        "isPartOf": {
+                            "@id": "https://440lab.com/#webpage"
+                        }
+                    },
+                    {
+                        "@type": "WebPageElement",
+                        "@id": "https://440lab.com/#rhythm",
+                        "name": "节奏",
+                        "description": "交互式节拍器练习与自动生成五线谱练习，支持对高音、低音、中音及次中音谱号进行节奏与音准评分。",
+                        "isPartOf": {
+                            "@id": "https://440lab.com/#webpage"
+                        }
+                    },
+                    {
+                        "@type": "WebPageElement",
+                        "@id": "https://440lab.com/#midi",
+                        "name": "MIDI",
+                        "description": "支持内置与本地标准 MIDI 文件选择及拖拽播放，支持内置或拖入 SF2/SF3 音色库、同步多轨五线谱、进度跳转、分轨静音以及跟随速度和拍号变化的彩色钢琴卷帘。",
+                        "isPartOf": {
+                            "@id": "https://440lab.com/#webpage"
+                        }
+                    },
+                    {
+                        "@type": "WebPageElement",
+                        "@id": "https://440lab.com/#pitch",
+                        "name": "音高",
+                        "description": "音准辨别与音高记忆练耳训练。",
+                        "isPartOf": {
+                            "@id": "https://440lab.com/#webpage"
+                        }
+                    },
+                    {
+                        "@type": "WebPageElement",
+                        "@id": "https://440lab.com/#match",
+                        "name": "听音",
+                        "description": "目标音高匹配与无参考半音阶音名听辨练耳训练。",
+                        "isPartOf": {
+                            "@id": "https://440lab.com/#webpage"
+                        }
+                    },
+                    {
+                        "@type": "WebPageElement",
+                        "@id": "https://440lab.com/#interval",
+                        "name": "音程",
+                        "description": "通过音高跨度识别与构建旋律音程的练耳训练。",
+                        "isPartOf": {
+                            "@id": "https://440lab.com/#webpage"
+                        }
+                    },
+                    {
+                        "@type": "WebPageElement",
+                        "@id": "https://440lab.com/#chord",
+                        "name": "和弦",
+                        "description": "识别大三、小三、减三和增三和弦性质的练耳训练。",
+                        "isPartOf": {
+                            "@id": "https://440lab.com/#webpage"
+                        }
+                    },
+                    {
+                        "@type": "WebPageElement",
+                        "@id": "https://440lab.com/#about",
+                        "name": "关于",
+                        "description": "关于 440 Lab 的功能介绍与使用说明。",
+                        "isPartOf": {
+                            "@id": "https://440lab.com/#webpage"
+                        }
+                    },
+                    {
+                        "@type": ["WebApplication", "LearningResource"],
+                        "@id": "https://440lab.com/#app",
+                        "url": "https://440lab.com/",
+                        "name": "440 Lab",
+                        "description": "免费在线调音器、节拍器、MIDI 播放器与可视化工具、节奏与识谱练习、参考音发生器，以及音高、音程与和弦练耳训练。",
+                        "softwareVersion": "1.1.8",
+                        "mainEntityOfPage": {
+                            "@id": "https://440lab.com/#webpage"
+                        },
+                        "about": [
+                            {
+                                "@type": "DefinedTerm",
+                                "name": "Musical pitch"
+                            },
+                            {
+                                "@type": "DefinedTerm",
+                                "name": "Rhythm"
+                            },
+                            {
+                                "@type": "DefinedTerm",
+                                "name": "Metronome"
+                            },
+                            {
+                                "@type": "DefinedTerm",
+                                "name": "MIDI"
+                            },
+                            {
+                                "@type": "DefinedTerm",
+                                "name": "Music notation"
+                            },
+                            {
+                                "@type": "DefinedTerm",
+                                "name": "Musical tuning"
+                            },
+                            {
+                                "@type": "DefinedTerm",
+                                "name": "Intonation"
+                            },
+                            {
+                                "@type": "DefinedTerm",
+                                "name": "Ear training"
+                            },
+                            {
+                                "@type": "DefinedTerm",
+                                "name": "Musical chords"
+                            },
+                            {
+                                "@type": "DefinedTerm",
+                                "name": "Musical intervals"
+                            },
+                            {
+                                "@type": "DefinedTerm",
+                                "name": "Chord quality"
+                            },
+                            {
+                                "@type": "DefinedTerm",
+                                "name": "Absolute pitch memory"
+                            },
+                            {
+                                "@type": "DefinedTerm",
+                                "name": "Absolute pitch"
+                            }
+                        ],
+                        "inLanguage": "zh-CN",
+                        "applicationCategory": "EducationalApplication",
+                        "applicationSubCategory": "Music tuner, interactive metronome, MIDI playback and visualization, sheet-music reading, absolute-pitch identification, pitch and interval training, chord ear training, and pitch-memory testing",
+                        "learningResourceType": "Interactive music training application",
+                        "teaches": [
+                            "Pitch matching",
+                            "Pitch discrimination",
+                            "Identifying chromatic note names without a reference",
+                            "Recognizing flat and sharp intonation",
+                            "Intonation",
+                            "Relative pitch",
+                            "Reading musical rhythms and note values",
+                            "Understanding time signatures, rests, and dotted notes",
+                            "Tuning by ear",
+                            "Melodic interval identification",
+                            "Chord-quality recognition",
+                            "Major, minor, diminished, and augmented triad identification",
+                            "Pitch memory"
+                        ],
+                        "assesses": [
+                            "Pitch discrimination",
+                            "Recognizing flat and sharp intonation",
+                            "Absolute-pitch note identification",
+                            "Target-pitch identification",
+                            "Intonation accuracy",
+                            "Rhythm attack and release timing",
+                            "Reading whole, half, quarter, eighth, and sixteenth notes",
+                            "Melodic interval identification",
+                            "Chord-quality recognition",
+                            "Triad identification",
+                            "Absolute pitch memory",
+                            "Interference-resistant pitch memory"
+                        ],
+                        "educationalLevel": [
+                            "beginner",
+                            "intermediate",
+                            "advanced"
+                        ],
+                        "educationalUse": "training",
+                        "audience": [
+                            {
+                                "@type": "Audience",
+                                "audienceType": "Musicians, singers, and instrumentalists"
+                            },
+                            {
+                                "@type": "EducationalAudience",
+                                "audienceType": "Music students",
+                                "educationalRole": "student"
+                            },
+                            {
+                                "@type": "EducationalAudience",
+                                "audienceType": "Music educators",
+                                "educationalRole": "teacher"
+                            }
+                        ],
+                        "interactivityType": "active",
+                        "potentialAction": [
+                            {
+                                "@type": "DonateAction",
+                                "name": "Sponsor on GitHub",
+                                "target": "https://github.com/sponsors/qwell"
+                            },
+                            {
+                                "@type": "DonateAction",
+                                "name": "Support on Ko-fi",
+                                "target": "https://ko-fi.com/northantara"
+                            }
+                        ],
+                        "isAccessibleForFree": true,
+                        "operatingSystem": "Any",
+                        "runtimePlatform": "Web browser",
+                        "browserRequirements": "Requires a modern web browser with Web Audio API support. Microphone tuning and vocal pitch-memory responses require MediaDevices support and microphone permission.",
+                        "datePublished": "2026-08-25",
+                        "dateModified": "2026-11-09",
+                        "screenshot": [
+                            {
+                                "@type": "ImageObject",
+                                "contentUrl": "https://440lab.com/assets/images/screenshot-tuner.png",
+                                "caption": "440 Lab live tuner showing detected pitch and intonation in cents",
+                                "encodingFormat": "image/png",
+                                "datePublished": "2026-08-27",
+                                "dateModified": "2026-09-06",
+                                "representativeOfPage": true
+                            },
+                            {
+                                "@type": "ImageObject",
+                                "contentUrl": "https://440lab.com/assets/images/screenshot-pitch-placement.png",
+                                "caption": "440 Lab pitch ear-training exercise for identifying flat and sharp intonation",
+                                "encodingFormat": "image/png",
+                                "datePublished": "2026-08-27",
+                                "dateModified": "2026-09-06",
+                                "representativeOfPage": true
+                            }
+                        ],
+                        "license": "https://spdx.org/licenses/GPL-3.0-or-later.html",
+                        "author": {
+                            "@id": "https://440lab.com/#jason-parker"
+                        },
+                        "maintainer": {
+                            "@id": "https://440lab.com/#jason-parker"
+                        },
+                        "publisher": {
+                            "@id": "https://440lab.com/#jeltz"
+                        },
+                        "copyrightHolder": {
+                            "@id": "https://440lab.com/#jason-parker"
+                        },
+                        "copyrightYear": 2026,
+                        "isPartOf": {
+                            "@id": "https://440lab.com/#website"
+                        },
+                        "offers": {
+                            "@type": "Offer",
+                            "price": 0,
+                            "priceCurrency": "USD"
+                        },
+                        "keywords": [
+                            "music tuner",
+                            "instrument tuner",
+                            "pitch tuner",
+                            "reference tone",
+                            "metronome",
+                            "tap tempo",
+                            "rhythm reading",
+                            "sheet music practice",
+                            "MIDI player",
+                            "MIDI visualizer",
+                            "piano roll",
+                            "time signatures",
+                            "dotted notes",
+                            "ear training",
+                            "pitch training",
+                            "interval ear training",
+                            "intonation training",
+                            "pitch placement",
+                            "relative pitch",
+                            "absolute pitch",
+                            "note identification",
+                            "musical intervals",
+                            "chord ear training",
+                            "chord quality",
+                            "triad identification",
+                            "major chords",
+                            "minor chords",
+                            "diminished chords",
+                            "augmented chords",
+                            "absolute pitch memory",
+                            "pitch recall",
+                            "cents",
+                            "A4 reference pitch",
+                            "guitar",
+                            "bass guitar",
+                            "violin",
+                            "viola",
+                            "cello",
+                            "double bass",
+                            "ukulele",
+                            "mandolin",
+                            "banjo",
+                            "voice",
+                            "brass",
+                            "woodwind",
+                            "string instruments"
+                        ],
+                        "featureList": [
+                            "Music tuner with adjustable A4 reference pitch and live pitch history",
+                            "Reference-tone playback",
+                            "Rhythm: interactive metronome practice and generated sheet music with four clefs, microphone pitch detection, and timing feedback",
+                            "Included and local Standard MIDI File selection and drag-and-drop playback with bundled or dropped SF2 and SF3 SoundFonts, synchronized multi-track sheet music for fixed meter, seeking, track muting, and a color-coded scrolling piano roll with tempo and time signature changes",
+                            "Flat and sharp pitch ear training",
+                            "Match: chromatic note identification without a reference",
+                            "Match: target-pitch identification",
+                            "Melodic interval ear training",
+                            "Major, minor, diminished, and augmented chord-quality identification",
+                            "Generated-tone absolute pitch-memory tests",
+                            "Interference-resistant pitch-memory tests",
+                            "Oscillator and microphone pitch recall",
+                            "Adjustable pitch ranges in cents",
+                            "Adaptive interval recognition and construction",
+                            "Sine and triangle waveforms",
+                            "Persistent practice statistics",
+                            "No account required",
+                            "Ad-free",
+                            "Open source"
+                        ]
+                    },
+                    {
+                        "@type": "SoftwareSourceCode",
+                        "@id": "https://440lab.com/#source",
+                        "url": "https://github.com/qwell/440lab",
+                        "name": "440 Lab Source Code",
+                        "description": "Source code for 440 Lab, a free browser-based tuner, metronome, MIDI player and visualizer, sheet-music, and ear-training application.",
+                        "sourceOrganization": {
+                            "@id": "https://440lab.com/#jeltz"
+                        },
+                        "codeRepository": "https://github.com/qwell/440lab",
+                        "programmingLanguage": ["JavaScript", "HTML", "CSS"],
+                        "datePublished": "2026-08-25",
+                        "dateModified": "2026-11-09",
+                        "license": "https://spdx.org/licenses/GPL-3.0-or-later.html",
+                        "author": {
+                            "@id": "https://440lab.com/#jason-parker"
+                        },
+                        "targetProduct": {
+                            "@id": "https://440lab.com/#app"
+                        }
+                    },
+                    {
+                        "@type": "Person",
+                        "@id": "https://440lab.com/#jason-parker",
+                        "name": "Jason Parker",
+                        "sameAs": [
+                            "https://ꩰ.com/@north",
+                            "https://github.com/qwell"
+                        ]
+                    },
+                    {
+                        "@type": "Organization",
+                        "@id": "https://440lab.com/#jeltz",
+                        "name": "Jeltz",
+                        "legalName": "Jeltz, LLC",
+                        "url": "https://jeltz.org/",
+                        "email": "north@jeltz.org",
+                        "logo": "https://440lab.com/assets/images/logo-dark-256x256.png",
+                        "duns": "06-396-2753",
+                        "founder": {
+                            "@id": "https://440lab.com/#jason-parker"
+                        }
+                    }
+                ]
+            }
+        </script>
+    </head>
+
+    <body>
+        <svg class="svg-symbols" aria-hidden="true">
+            <symbol id="microphone-on-icon" viewBox="0 0 640 640">
+                <!-- !Font Awesome Free v7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2026 Fonticons, Inc. -->
+                <path
+                    d="M320 64C267 64 224 107 224 160L224 288C224 341 267 384 320 384C373 384 416 341 416 288L416 160C416 107 373 64 320 64zM176 248C176 234.7 165.3 224 152 224C138.7 224 128 234.7 128 248L128 288C128 385.9 201.3 466.7 296 478.5L296 528L248 528C234.7 528 224 538.7 224 552C224 565.3 234.7 576 248 576L392 576C405.3 576 416 565.3 416 552C416 538.7 405.3 528 392 528L344 528L344 478.5C438.7 466.7 512 385.9 512 288L512 248C512 234.7 501.3 224 488 224C474.7 224 464 234.7 464 248L464 288C464 367.5 399.5 432 320 432C240.5 432 176 367.5 176 288L176 248z"
+                />
+            </symbol>
+            <symbol id="microphone-off-icon" viewBox="0 0 640 640">
+                <path
+                    d="M73 39.1C63.6 29.7 48.4 29.7 39.1 39.1C29.8 48.5 29.7 63.7 39 73.1L567 601.1C576.4 610.5 591.6 610.5 600.9 601.1C610.2 591.7 610.3 576.5 600.9 567.2L456.7 422.8C490.9 388.2 512 340.6 512 288L512 248C512 234.7 501.3 224 488 224C474.7 224 464 234.7 464 248L464 288C464 327.3 448.3 362.9 422.7 388.9L388.8 355C405.6 337.7 416 314 416 288L416 160C416 107 373 64 320 64C267 64 224 107 224 160L224 190.2L73 39.2zM371.3 473.1L329.9 431.7C326.6 431.9 323.4 432 320.1 432C240.6 432 176.1 367.5 176.1 288L176.1 277.8L132.5 234.2C129.7 238.1 128.1 242.9 128.1 248L128.1 288C128.1 385.9 201.4 466.7 296.1 478.5L296.1 528L248.1 528C234.8 528 224.1 538.7 224.1 552C224.1 565.3 234.8 576 248.1 576L392.1 576C405.4 576 416.1 565.3 416.1 552C416.1 538.7 405.4 528 392.1 528L344.1 528L344.1 478.5C353.4 477.3 362.5 475.5 371.4 473.1z"
+                />
+            </symbol>
+        </svg>
+
+        <header class="site-header">
+            <div class="page-width site-header-inner">
+                <button
+                    class="nav-toggle"
+                    type="button"
+                    aria-label="打开导航"
+                    aria-controls="site-navigation"
+                    aria-expanded="false"
+                >
+                    <span class="nav-toggle-icon" aria-hidden="true"></span>
+                </button>
+
+                <h1 class="site-title">
+                    <a href="https://440lab.com/" title="访问 440lab.com">
+                        440 Lab
+                    </a>
+                </h1>
+
+                <div class="global-volume field">
+                    <label for="global-volume">
+                        音量 (<span data-output="global-volume-percent"
+                            >80%</span
+                        >)
+                    </label>
+
+                    <div class="control-group">
+                        <button
+                            class="icon-button icon-button-small"
+                            data-action="global-volume-toggle"
+                            type="button"
+                            aria-label="静音"
+                            title="静音"
+                        >
+                            <span
+                                data-output="global-volume-icon"
+                                aria-hidden="true"
+                                >🔊</span
+                            >
+                        </button>
+
+                        <input
+                            id="global-volume"
+                            data-setting="global-volume"
+                            type="range"
+                            min="0"
+                            max="1"
+                            step="0.01"
+                            value="0.8"
+                        />
+
+                        <button
+                            class="icon-button icon-button-small microphone-button"
+                            data-action="global-microphone-toggle"
+                            type="button"
+                            aria-label="启用麦克风"
+                            aria-pressed="false"
+                            title="启用麦克风"
+                        >
+                            <svg
+                                class="microphone-icon microphone-icon-on"
+                                aria-hidden="true"
+                            >
+                                <use href="#microphone-on-icon"></use>
+                            </svg>
+
+                            <svg
+                                class="microphone-icon microphone-icon-off"
+                                aria-hidden="true"
+                            >
+                                <use href="#microphone-off-icon"></use>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="global-reference field">
+                    <label for="global-a4">
+                        A4 基准音高 (Hz)
+
+                        <span
+                            class="info-tip"
+                            tabindex="0"
+                            aria-label="设置用于计算所有音符频率的基准音高，440 Hz 为标准音乐会音高。"
+                        >
+                            ⓘ
+                        </span>
+                    </label>
+                    <div class="control-group">
+                        <input
+                            id="global-a4"
+                            data-setting="global-reference-a4"
+                            type="number"
+                            min="300"
+                            max="600"
+                            step="0.001"
+                            value="440.000"
+                        />
+
+                        <button
+                            data-action="global-settings-reset"
+                            type="button"
+                        >
+                            重置设置
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <nav
+            id="site-navigation"
+            class="site-nav"
+            aria-label="440 Lab 功能导航"
+            aria-hidden="true"
+            inert
+            hidden
+        >
+            <ul class="nav-list">
+                <li>
+                    <button
+                        class="nav-item"
+                        data-section="tuner"
+                        type="button"
+                        aria-controls="tuner-tuning-panel"
+                    >
+                        调音
+                    </button>
+                </li>
+
+                <li class="nav-group">
+                    <button
+                        class="nav-item"
+                        data-section="rhythm"
+                        type="button"
+                        aria-controls="rhythm-panel"
+                    >
+                        节奏
+                    </button>
+                    <ul class="nav-modes">
+                        <li>
+                            <button
+                                type="button"
+                                data-nav-section="rhythm"
+                                data-nav-mode="metronome"
+                            >
+                                节拍器
+                            </button>
+                        </li>
+                        <!--
+                        <li>
+                            <button
+                                type="button"
+                                data-nav-section="rhythm"
+                                data-nav-mode="sheet"
+                            >
+                                Sheet music
+                            </button>
+                        </li>
+                        -->
+                    </ul>
+                </li>
+
+                <li class="nav-group">
+                    <button
+                        class="nav-item"
+                        data-section="midi"
+                        type="button"
+                        aria-controls="midi-panel"
+                    >
+                        MIDI
+                    </button>
+                    <ul class="nav-modes">
+                        <!--
+                        <li>
+                            <button
+                                type="button"
+                                data-nav-section="midi"
+                                data-nav-mode="sheet"
+                            >
+                                Sheet music
+                            </button>
+                        </li>
+                        -->
+                        <li>
+                            <button
+                                type="button"
+                                data-nav-section="midi"
+                                data-nav-mode="piano-roll"
+                            >
+                                钢琴卷帘
+                            </button>
+                        </li>
+                    </ul>
+                </li>
+
+                <li class="nav-group">
+                    <button
+                        class="nav-item"
+                        data-section="pitch"
+                        type="button"
+                        aria-controls="pitch-panel"
+                    >
+                        音高
+                    </button>
+                    <ul class="nav-modes">
+                        <li>
+                            <button
+                                type="button"
+                                data-nav-section="pitch"
+                                data-nav-mode="placement"
+                            >
+                                音准辨别
+                            </button>
+                        </li>
+                        <li>
+                            <button
+                                type="button"
+                                data-nav-section="pitch"
+                                data-nav-mode="memory"
+                            >
+                                音高记忆
+                            </button>
+                        </li>
+                    </ul>
+                </li>
+
+                <li class="nav-group">
+                    <button
+                        class="nav-item"
+                        data-section="match"
+                        type="button"
+                        aria-controls="match-panel"
+                    >
+                        听音
+                    </button>
+                    <ul class="nav-modes">
+                        <li>
+                            <button
+                                type="button"
+                                data-nav-section="match"
+                                data-nav-mode="target"
+                            >
+                                目标匹配
+                            </button>
+                        </li>
+                        <li>
+                            <button
+                                type="button"
+                                data-nav-section="match"
+                                data-nav-mode="identification"
+                            >
+                                音名听辨
+                            </button>
+                        </li>
+                        <li>
+                            <button
+                                type="button"
+                                data-nav-section="match"
+                                data-nav-mode="melody"
+                            >
+                                连续听辨
+                            </button>
+                        </li>
+                    </ul>
+                </li>
+
+                <li class="nav-group">
+                    <button
+                        class="nav-item"
+                        data-section="interval"
+                        type="button"
+                        aria-controls="interval-panel"
+                    >
+                        音程
+                    </button>
+                    <ul class="nav-modes">
+                        <li>
+                            <button
+                                type="button"
+                                data-nav-section="interval"
+                                data-nav-mode="recognition"
+                            >
+                                音程识别
+                            </button>
+                        </li>
+                        <li>
+                            <button
+                                type="button"
+                                data-nav-section="interval"
+                                data-nav-mode="construction"
+                            >
+                                音程构建
+                            </button>
+                        </li>
+                    </ul>
+                </li>
+
+                <li>
+                    <button
+                        class="nav-item"
+                        data-section="chord"
+                        type="button"
+                        aria-controls="chord-quality-panel"
+                    >
+                        和弦
+                    </button>
+                </li>
+
+                <li>
+                    <button
+                        class="nav-item is-active"
+                        data-section="about"
+                        type="button"
+                        aria-current="page"
+                        aria-controls="about-panel"
+                    >
+                        关于
+                    </button>
+                </li>
+            </ul>
+        </nav>
+
+        <main class="page-width">
+            <!-- Tuning -->
+            <section
+                id="tuner-tuning-panel"
+                class="section-panel"
+                data-panel="tuner"
+                hidden
+            >
+                <h2 class="sr-only">调音</h2>
+                <div data-mode-panel="tuning">
+                    <h3 class="blurb">
+                        播放指定音符或琴弦作为参考音，或开启麦克风实时识别音高，并与所选琴弦或最近音名对比。下方曲线图显示最近
+                        8 秒内检测到的音高变化。
+                    </h3>
+
+                    <div class="practice">
+                        <div class="practice-buttons">
+                            <button
+                                class="icon-button"
+                                data-action="tuner-tuning-play"
+                                type="button"
+                                aria-label="播放参考音"
+                                title="播放"
+                            >
+                                <span aria-hidden="true">▶</span>
+                            </button>
+
+                            <button
+                                class="icon-button"
+                                data-action="tuner-tuning-stop"
+                                type="button"
+                                aria-label="停止参考音"
+                                title="停止"
+                            >
+                                <span aria-hidden="true">■</span>
+                            </button>
+
+                            <button
+                                class="icon-button microphone-button"
+                                data-action="global-microphone-toggle"
+                                type="button"
+                                aria-label="启用麦克风"
+                                aria-pressed="false"
+                                title="启用麦克风"
+                            >
+                                <svg
+                                    class="microphone-icon microphone-icon-on"
+                                    aria-hidden="true"
+                                >
+                                    <use href="#microphone-on-icon"></use>
+                                </svg>
+
+                                <svg
+                                    class="microphone-icon microphone-icon-off"
+                                    aria-hidden="true"
+                                >
+                                    <use href="#microphone-off-icon"></use>
+                                </svg>
+                            </button>
+                        </div>
+                        <div class="practice-content-column-4">
+                            <div class="tuner-tuning-header">
+                                <strong
+                                    class="tuner-tuning-note"
+                                    data-output="tuner-tuning-closest"
+                                >
+                                    --
+                                </strong>
+
+                                <span
+                                    class="tuner-tuning-target-frequency"
+                                    data-output="tuner-tuning-target"
+                                >
+                                    -- Hz
+                                </span>
+                            </div>
+
+                            <div class="tuner-tuning-gauge">
+                                <div
+                                    class="tuner-tuning-scale"
+                                    aria-hidden="true"
+                                >
+                                    <span class="tuner-tuning-scale-left"
+                                        >-50</span
+                                    >
+                                    <span class="tuner-tuning-scale-center"
+                                        >0 音分</span
+                                    >
+                                    <span class="tuner-tuning-scale-right"
+                                        >+50</span
+                                    >
+                                </div>
+
+                                <div class="indicator-track">
+                                    <span
+                                        class="tuner-tuning-tick"
+                                        style="left: 10%"
+                                    ></span>
+                                    <span
+                                        class="tuner-tuning-tick"
+                                        style="left: 20%"
+                                    ></span>
+                                    <span
+                                        class="tuner-tuning-tick"
+                                        style="left: 30%"
+                                    ></span>
+                                    <span
+                                        class="tuner-tuning-tick"
+                                        style="left: 40%"
+                                    ></span>
+
+                                    <span
+                                        class="tuner-tuning-tick tuner-tuning-tick-center"
+                                        style="left: 50%"
+                                    ></span>
+
+                                    <span
+                                        class="tuner-tuning-tick"
+                                        style="left: 60%"
+                                    ></span>
+                                    <span
+                                        class="tuner-tuning-tick"
+                                        style="left: 70%"
+                                    ></span>
+                                    <span
+                                        class="tuner-tuning-tick"
+                                        style="left: 80%"
+                                    ></span>
+                                    <span
+                                        class="tuner-tuning-tick"
+                                        style="left: 90%"
+                                    ></span>
+
+                                    <span
+                                        class="tuner-tuning-needle"
+                                        data-output="tuner-tuning-needle"
+                                    ></span>
+                                </div>
+                            </div>
+
+                            <div class="tuner-tuning-footer">
+                                <strong
+                                    class="tuner-tuning-cents"
+                                    data-output="tuner-tuning-cents"
+                                >
+                                    --
+                                </strong>
+
+                                <span
+                                    class="tuner-tuning-detected-frequency"
+                                    data-output="tuner-tuning-detected"
+                                >
+                                    -- Hz（待检测）
+                                </span>
+                            </div>
+
+                            <div
+                                class="sr-only"
+                                data-output="tuner-tuning-status"
+                                aria-live="polite"
+                            >
+                                麦克风已关闭
+                            </div>
+                        </div>
+
+                        <div
+                            class="practice-content-column-3 tuner-tuning-strings"
+                            data-output="tuner-tuning-strings"
+                            role="group"
+                            aria-label="琴弦参考音（按弦序排列）。点击音符即可开始或停止播放。"
+                            hidden
+                        ></div>
+
+                        <canvas
+                            class="practice-content-column-4 tuner-tuning-history"
+                            data-output="tuner-tuning-history"
+                            role="img"
+                        ></canvas>
+                    </div>
+                    <div class="settings field-grid">
+                        <h3 class="settings-heading">设置</h3>
+                        <div class="field">
+                            <label for="tuner-tuning-note">
+                                音符 (<span
+                                    data-output="tuner-tuning-note-frequency"
+                                ></span
+                                >)
+                            </label>
+
+                            <div class="control-row">
+                                <select
+                                    id="tuner-tuning-note"
+                                    data-setting="shared-note"
+                                    data-note="tuner-tuning"
+                                ></select>
+                            </div>
+                        </div>
+
+                        <div class="field">
+                            <label for="tuner-tuning-waveform">
+                                波形
+
+                                <span
+                                    class="info-tip"
+                                    tabindex="0"
+                                    aria-label="正弦波为纯音；三角波包含奇次谐波，音色更饱满。"
+                                >
+                                    ⓘ
+                                </span>
+                            </label>
+
+                            <div class="control-row">
+                                <select
+                                    id="tuner-tuning-waveform"
+                                    data-setting="tuner-tuning-waveform"
+                                    data-waveform="tuner-tuning"
+                                >
+                                    <option value="triangle">三角波</option>
+                                    <option value="sine" selected>
+                                        正弦波
+                                    </option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="field">
+                            <label for="tuner-tuning-instrument">乐器</label>
+                            <div class="control-row">
+                                <select
+                                    id="tuner-tuning-instrument"
+                                    data-setting="tuner-tuning-instrument"
+                                >
+                                    <option value=""></option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="field">
+                            <label for="tuner-tuning-tuning">调弦</label>
+                            <div class="control-row">
+                                <select
+                                    id="tuner-tuning-tuning"
+                                    data-setting="tuner-tuning-tuning"
+                                    disabled
+                                ></select>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Rhythm -->
+            <section
+                id="rhythm-panel"
+                class="section-panel"
+                data-panel="rhythm"
+                hidden
+            >
+                <h2 class="sr-only">节奏</h2>
+                <div data-mode-panel="metronome">
+                    <h3 class="blurb">
+                        跟随移动的节拍点按空格键或点击按钮，查看每次敲击的抢拍/拖拍误差及节奏稳定性。
+                    </h3>
+                    <div class="practice">
+                        <div class="practice-buttons">
+                            <button
+                                class="icon-button"
+                                data-action="rhythm-metronome-play"
+                                type="button"
+                                aria-label="启动节拍器"
+                                title="播放"
+                            >
+                                <span aria-hidden="true">▶</span>
+                            </button>
+
+                            <button
+                                class="icon-button"
+                                data-action="global-stop"
+                                type="button"
+                                aria-label="停止节拍器"
+                                title="停止"
+                            >
+                                <span aria-hidden="true">■</span>
+                            </button>
+                        </div>
+                        <div class="practice-content-column-2">
+                            <div
+                                id="rhythm-metronome-feedback"
+                                class="practice-result"
+                            >
+                                <div class="indicator-track" aria-hidden="true">
+                                    <span class="rhythm-beat-target"></span>
+                                    <span
+                                        id="rhythm-metronome-dot"
+                                        class="rhythm-beat-dot"
+                                    ></span>
+                                    <span
+                                        id="rhythm-metronome-mark"
+                                        class="rhythm-metronome-mark"
+                                        hidden
+                                    ></span>
+                                </div>
+                            </div>
+                            <div class="rhythm-beat-labels" aria-hidden="true">
+                                <span>- 抢拍</span>
+                                <span>准拍</span>
+                                <span>拖拍 +</span>
+                            </div>
+                        </div>
+                        <div
+                            class="practice-responses practice-content-column-2"
+                        >
+                            <button
+                                id="rhythm-metronome-tap"
+                                class="rhythm-metronome-tap"
+                                type="button"
+                                disabled
+                            >
+                                敲击
+                            </button>
+                        </div>
+                        <p
+                            id="rhythm-metronome-result"
+                            class="practice-result rhythm-metronome-result"
+                            role="status"
+                        ></p>
+                        <dl class="practice-stats">
+                            <div class="stats-with-action">
+                                <dt>连对</dt>
+                                <dd>
+                                    <strong
+                                        data-output="rhythm-metronome-streak"
+                                        >0</strong
+                                    >
+                                    <button
+                                        class="link-button"
+                                        data-action="rhythm-metronome-stats-clear"
+                                        type="button"
+                                        title="清除节拍器统计数据"
+                                    >
+                                        清除
+                                    </button>
+                                </dd>
+                            </div>
+                            <div>
+                                <dt>平均误差</dt>
+                                <dd
+                                    data-output="rhythm-metronome-mean-error"
+                                    data-unit="ms"
+                                >
+                                    --
+                                </dd>
+                            </div>
+                            <div>
+                                <dt>最佳</dt>
+                                <dd
+                                    data-output="rhythm-metronome-best"
+                                    data-unit="ms"
+                                >
+                                    --
+                                </dd>
+                            </div>
+                        </dl>
+                    </div>
+                    <div class="settings field-grid">
+                        <h3 class="settings-heading">设置</h3>
+                        <div class="field">
+                            <label for="rhythm-metronome-bpm">
+                                BPM
+                                <span
+                                    class="info-tip"
+                                    tabindex="0"
+                                    aria-label="每分钟节拍数（BPM）。数值越大速度越快，60 BPM 表示每秒一拍。"
+                                >
+                                    ⓘ
+                                </span>
+                            </label>
+                            <div class="control-row control-group">
+                                <input
+                                    id="rhythm-metronome-bpm"
+                                    data-setting="shared-rhythm-bpm"
+                                    type="number"
+                                    min="30"
+                                    max="240"
+                                    step="1"
+                                    value="100"
+                                />
+                                <button
+                                    data-action="rhythm-tempo-tap"
+                                    type="button"
+                                    title="点击测速"
+                                    aria-label="点击测速"
+                                >
+                                    测速
+                                </button>
+                            </div>
+                        </div>
+                        <div class="field">
+                            <label for="rhythm-metronome-time-signature">
+                                拍号
+                                <span
+                                    class="info-tip"
+                                    tabindex="0"
+                                    aria-label="设置每小节的拍数与律动分组方式，首拍带有重音。如 6/8 等复拍子每 3 个八分音符为一大拍。"
+                                >
+                                    ⓘ
+                                </span>
+                            </label>
+                            <div class="control-row">
+                                <select
+                                    id="rhythm-metronome-time-signature"
+                                    class="rhythm-time-signature"
+                                    data-setting="shared-rhythm-time-signature"
+                                >
+                                    <option value="2/4">2/4 - 𝅘𝅥</option>
+                                    <option value="3/4">3/4 - 𝅘𝅥</option>
+                                    <option value="4/4" selected>
+                                        4/4 - 𝄴 (常用拍)
+                                    </option>
+                                    <option value="2/2">
+                                        2/2 - 𝄵 (二二拍)
+                                    </option>
+                                    <option value="3/8">3/8 - 𝅘𝅥𝅮</option>
+                                    <option value="6/8">6/8 - 𝅘𝅥.</option>
+                                    <option value="9/8">9/8 - 𝅘𝅥.</option>
+                                    <option value="12/8">12/8 - 𝅘𝅥.</option>
+                                    <option value="5/4">5/4 - 𝅘𝅥</option>
+                                    <option value="7/8">7/8 - 𝅘𝅥𝅮</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+
+                    <details class="practice-guide">
+                        <summary>节拍器练习说明</summary>
+                        <p>
+                            点击“播放”后，在移动圆点经过中心线时按空格键或点击“敲击”按钮。请跟上每一次节拍声（包括细分拍）。统计结果基于最近
+                            20
+                            次敲击（每拍计一次）。平均误差衡量与节拍线的绝对偏差，平均偏差则显示你整体偏快（抢拍）还是偏慢（拖拍）。设备音频延迟可能会影响测量结果。
+                        </p>
+                    </details>
+                </div>
+                <div data-mode-panel="sheet" hidden>
+                    <h3 class="blurb">
+                        阅读五线谱上的节奏与音高，通过麦克风唱奏整段乐句，或为每个音符按住空格键。你也可以将
+                        SF2 或 SF3 SoundFont 音色库拖入此页面用于提示音播放。
+                    </h3>
+                    <div class="practice">
+                        <div class="field">
+                            <label for="rhythm-sheet-soundfont">
+                                SoundFont 音色库
+                            </label>
+                            <div class="control-row">
+                                <select
+                                    id="rhythm-sheet-soundfont"
+                                    data-setting="shared-soundfont"
+                                    title="选择 SoundFont 音色库，或将 .sf2 / .sf3 文件拖入此页面"
+                                ></select>
+                            </div>
+                        </div>
+                        <p
+                            class="soundfont-status practice-content-column-3"
+                            data-output="soundfont-status"
+                            role="status"
+                            hidden
+                        ></p>
+                        <div class="practice-buttons">
+                            <button
+                                class="icon-button"
+                                data-action="rhythm-sheet-rewind"
+                                type="button"
+                                aria-label="回到开头"
+                                title="回到开头"
+                                disabled
+                            >
+                                <span aria-hidden="true">⏮</span>
+                            </button>
+
+                            <button
+                                class="icon-button"
+                                data-action="rhythm-sheet-play"
+                                type="button"
+                                aria-label="播放"
+                                title="播放"
+                                aria-pressed="false"
+                            >
+                                <span aria-hidden="true">⏯</span>
+                            </button>
+
+                            <button
+                                class="icon-button"
+                                data-action="rhythm-sheet-new"
+                                type="button"
+                                title="生成新乐句并播放"
+                                aria-label="生成新乐句并播放"
+                            >
+                                <span aria-hidden="true">↻</span>
+                            </button>
+                        </div>
+                        <div class="practice-content-column-4">
+                            <div
+                                id="rhythm-sheet-score"
+                                class="sheet-score"
+                                role="group"
+                                aria-disabled="true"
+                                aria-label="通过麦克风演奏，或使用空格键 / 鼠标按住每个音符"
+                                aria-describedby="rhythm-sheet-description"
+                            ></div>
+                        </div>
+                        <div
+                            class="practice-responses practice-content-column-4"
+                        >
+                            <button
+                                id="rhythm-sheet-hold"
+                                class="rhythm-sheet-hold"
+                                type="button"
+                                aria-label="按住音符（空格键）"
+                                aria-keyshortcuts="Space"
+                                title="使用空格键或鼠标按住音符"
+                                disabled
+                            >
+                                按住音符
+                            </button>
+                            <div class="rhythm-sheet-count-in">
+                                <span id="rhythm-sheet-count-label"
+                                    >准备进入预备拍</span
+                                >
+                            </div>
+                        </div>
+                        <div
+                            id="rhythm-sheet-practice-results"
+                            class="practice-results practice-content-column-2"
+                            hidden
+                        >
+                            <p id="rhythm-sheet-result" role="status"></p>
+                            <dl
+                                id="rhythm-sheet-stats"
+                                role="status"
+                                hidden
+                            ></dl>
+                            <p id="rhythm-sheet-results-heading" hidden>
+                                逐音符评测明细
+                            </p>
+                            <ul
+                                id="rhythm-sheet-results"
+                                aria-label="逐音符识谱评测结果"
+                                hidden
+                            ></ul>
+                        </div>
+                        <p id="rhythm-sheet-description" class="sr-only"></p>
+                    </div>
+                    <div class="settings field-grid">
+                        <h3 class="settings-heading">设置</h3>
+                        <div class="field">
+                            <label for="rhythm-sheet-bpm">
+                                BPM
+
+                                <span
+                                    class="info-tip"
+                                    tabindex="0"
+                                    aria-label="每分钟节拍数（BPM）。数值越大速度越快，60 BPM 表示每秒一拍。"
+                                >
+                                    ⓘ
+                                </span>
+                            </label>
+
+                            <div class="control-row control-group">
+                                <input
+                                    id="rhythm-sheet-bpm"
+                                    data-setting="shared-rhythm-bpm"
+                                    type="number"
+                                    min="30"
+                                    max="240"
+                                    step="1"
+                                    value="100"
+                                />
+                                <button
+                                    data-action="rhythm-tempo-tap"
+                                    type="button"
+                                    title="点击测速"
+                                    aria-label="点击测速"
+                                >
+                                    测速
+                                </button>
+                            </div>
+                        </div>
+
+                        <div class="field">
+                            <label for="rhythm-sheet-time-signature">
+                                拍号
+
+                                <span
+                                    class="info-tip"
+                                    tabindex="0"
+                                    aria-label="设置每小节的拍数与律动分组方式，首拍带有重音。如 6/8 等复拍子每 3 个八分音符为一大拍。"
+                                >
+                                    ⓘ
+                                </span>
+                            </label>
+
+                            <div class="control-row">
+                                <select
+                                    id="rhythm-sheet-time-signature"
+                                    class="rhythm-time-signature"
+                                    data-setting="shared-rhythm-time-signature"
+                                >
+                                    <option value="2/4">2/4 - 𝅘𝅥</option>
+                                    <option value="3/4">3/4 - 𝅘𝅥</option>
+                                    <option value="4/4" selected>
+                                        4/4 - 𝄴 (常用拍)
+                                    </option>
+                                    <option value="2/2">
+                                        2/2 - 𝄵 (二二拍)
+                                    </option>
+                                    <option value="3/8">3/8 - 𝅘𝅥𝅮</option>
+                                    <option value="6/8">6/8 - 𝅘𝅥.</option>
+                                    <option value="9/8">9/8 - 𝅘𝅥.</option>
+                                    <option value="12/8">12/8 - 𝅘𝅥.</option>
+                                    <option value="5/4">5/4 - 𝅘𝅥</option>
+                                    <option value="7/8">7/8 - 𝅘𝅥𝅮</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="field">
+                            <label for="rhythm-sheet-note-values">
+                                音符时值
+                                <span
+                                    class="info-tip"
+                                    tabindex="0"
+                                    aria-label="“全部”包含全音符、二分、四分、八分、十六分音符与休止符；“全部 + 附点”还会使用附点二分和附点四分音符。附点将原时值延长一半。"
+                                >
+                                    ⓘ
+                                </span>
+                            </label>
+                            <div class="control-row">
+                                <select
+                                    id="rhythm-sheet-note-values"
+                                    data-setting="rhythm-sheet-note-values"
+                                >
+                                    <option value="all" selected>全部</option>
+                                    <option value="all-dotted">
+                                        全部 + 附点
+                                    </option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="field">
+                            <label for="rhythm-sheet-bars">小节数</label>
+                            <div class="control-row">
+                                <select
+                                    id="rhythm-sheet-bars"
+                                    data-setting="rhythm-sheet-bars"
+                                >
+                                    <option value="2">2</option>
+                                    <option value="4" selected>4</option>
+                                    <option value="6">6</option>
+                                    <option value="8">8</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="field">
+                            <label for="rhythm-sheet-clef">谱号</label>
+                            <div class="control-row">
+                                <select
+                                    id="rhythm-sheet-clef"
+                                    data-setting="rhythm-sheet-clef"
+                                >
+                                    <option value="treble" selected>
+                                        高音谱号
+                                    </option>
+                                    <option value="bass">低音谱号</option>
+                                    <option value="alto">中音谱号</option>
+                                    <option value="tenor">次中音谱号</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="field">
+                            <label for="rhythm-sheet-pitches">音高范围</label>
+                            <div class="control-row">
+                                <select
+                                    id="rhythm-sheet-pitches"
+                                    data-setting="rhythm-sheet-pitches"
+                                >
+                                    <option value="natural" selected>
+                                        自然音
+                                    </option>
+                                    <option value="chromatic">半音阶</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+
+                    <details class="practice-guide">
+                        <summary>识谱练习说明</summary>
+                        <p>
+                            选择一个谱号，通过麦克风演唱或演奏出每个音符，评测报告会将你演唱的起音、收音时机及音高与乐谱对比。请清晰发出每个音并在休止符处保持安静。你也可以直接按住空格键、页面按钮或谱面区域（仅评估节奏）。音符与预备拍会从右侧向固定演奏线移动。
+                        </p>
+                        <p>
+                            蓝色引导条在音符到达演奏线前显示其完整时值；红色高亮层显示你实际按住或发声的时间段，包括提前抢拍、延迟松开以及在休止符期间的多余发声。
+                        </p>
+                        <p id="rhythm-sheet-meter-help"></p>
+                        <p>
+                            全音符为空心符头且无符干；二分音符为空心符头加符干；四分音符为实心符头加符干；八分音符加一条符尾，十六分音符加两条符尾。短音符连写时，符杠会替代符尾（一条符杠表示八分音符，两条表示十六分音符）。每级音符时值为前一级的二分之一。
+                        </p>
+                        <p>
+                            跨小节线的弧形延音线用于连接两个相同音高的音符：只需在第一个音符起音一次，并持续保持至延音线结束。
+                        </p>
+                        <p>
+                            附点会将原音符时值增加一半。在 4/4 拍中，四分音符占
+                            1 拍，附点四分音符占 1 + ½ = 1½ 拍；二分音符占 2
+                            拍，附点二分音符占 2 + 1 = 3
+                            拍。休止符也可以带附点。
+                        </p>
+                        <p>
+                            负毫秒表示提前（抢拍），正毫秒表示延后（拖拍）。起音与收音误差会分别统计。设备与音频延迟可能会影响最终读数。
+                        </p>
+                    </details>
+                </div>
+            </section>
+
+            <!-- MIDI -->
+            <section
+                id="midi-panel"
+                class="section-panel"
+                data-panel="midi"
+                hidden
+            >
+                <h2 class="sr-only">MIDI</h2>
+                <div data-mode-panel="sheet">
+                    <h3 class="blurb">
+                        选择内置 MIDI
+                        文件、点击导入本地文件或直接拖放文件，即可在五线谱视图中同步查看与播放。你也可以将
+                        SF2 或 SF3 SoundFont
+                        音色库拖入页面更换乐器音色。五线谱视图目前仅支持单一拍号的文件；包含拍号变化的文件请使用“钢琴卷帘”。
+                    </h3>
+                    <p class="practice-note">
+                        此模块仍在完善中，可能存在异常，欢迎前往
+                        <a
+                            href="https://github.com/qwell/440lab/issues"
+                            target="_blank"
+                            rel="noopener"
+                            >GitHub</a
+                        >
+                        反馈问题。
+                    </p>
+                    <div class="practice">
+                        <div class="practice-content-column-2 field-grid">
+                            <div class="field">
+                                <label for="midi-sheet-library"
+                                    >MIDI 文件</label
+                                >
+                                <div class="control-row control-group">
+                                    <button
+                                        class="icon-button"
+                                        data-action="midi-attach"
+                                        type="button"
+                                        aria-controls="midi-sheet-file"
+                                        aria-label="选择本地 MIDI 文件"
+                                        title="选择本地 MIDI 文件"
+                                    >
+                                        <span aria-hidden="true">📎</span>
+                                    </button>
+                                    <select
+                                        id="midi-sheet-library"
+                                        data-input="shared-midi-library"
+                                    ></select>
+                                </div>
+                                <input
+                                    id="midi-sheet-file"
+                                    class="sr-only"
+                                    data-input="midi-file-input"
+                                    type="file"
+                                    accept=".mid,.midi,audio/midi,audio/x-midi"
+                                    tabindex="-1"
+                                />
+                            </div>
+                            <div class="field">
+                                <label for="midi-sheet-soundfont">
+                                    SoundFont 音色库
+                                </label>
+                                <div class="control-row">
+                                    <select
+                                        id="midi-sheet-soundfont"
+                                        data-setting="shared-soundfont"
+                                        title="选择 SoundFont 音色库，或将 .sf2 / .sf3 文件拖入此页面"
+                                    ></select>
+                                </div>
+                            </div>
+                        </div>
+                        <p class="practice-note practice-content-column-3">
+                            <span
+                                class="midi-player-status"
+                                data-output="midi-player-status"
+                                role="status"
+                                >请选择内置 MIDI
+                                文件、点击导入本地文件或拖入文件。</span
+                            >
+                            <span
+                                class="soundfont-status"
+                                data-output="soundfont-status"
+                                role="status"
+                                hidden
+                            ></span>
+                        </p>
+                        <div class="practice-buttons">
+                            <button
+                                class="icon-button"
+                                data-action="midi-rewind"
+                                type="button"
+                                aria-label="回到开头"
+                                title="回到开头"
+                                disabled
+                            >
+                                <span aria-hidden="true">⏮</span>
+                            </button>
+
+                            <button
+                                class="icon-button"
+                                data-action="midi-play"
+                                type="button"
+                                aria-label="播放"
+                                title="播放"
+                                aria-pressed="false"
+                                disabled
+                            >
+                                <span aria-hidden="true">⏯</span>
+                            </button>
+                        </div>
+                        <div
+                            class="midi-player-time-row practice-content-column-4"
+                            hidden
+                        >
+                            <span data-output="midi-player-current-time"
+                                >0:00</span
+                            >
+                            <input
+                                class="midi-player-seek"
+                                data-input="shared-midi-seek"
+                                type="range"
+                                min="0"
+                                max="0"
+                                step="1"
+                                value="0"
+                                aria-label="MIDI 播放进度"
+                                disabled
+                            />
+                            <span data-output="midi-player-total-time"
+                                >0:00</span
+                            >
+                        </div>
+                        <div
+                            id="midi-sheet-tracks"
+                            class="midi-sheet-tracks practice-content-column-4"
+                            hidden
+                        ></div>
+                    </div>
+                </div>
+                <div data-mode-panel="piano-roll" hidden>
+                    <h3 class="blurb">
+                        选择内置 MIDI
+                        文件、点击导入本地文件或直接拖放文件，在自动跟随拍号变化的小节线钢琴卷帘中播放并查看音符。你也可以将
+                        SF2 或 SF3 SoundFont 音色库拖入此页面更换乐器音色。
+                    </h3>
+                    <div class="practice">
+                        <div class="practice-content-column-3 field-grid">
+                            <div class="field">
+                                <label for="midi-piano-roll-library"
+                                    >MIDI 文件</label
+                                >
+                                <div class="control-row control-group">
+                                    <button
+                                        class="icon-button"
+                                        data-action="midi-attach"
+                                        type="button"
+                                        aria-controls="midi-piano-roll-file"
+                                        aria-label="选择本地 MIDI 文件"
+                                        title="选择本地 MIDI 文件"
+                                    >
+                                        <span aria-hidden="true">📎</span>
+                                    </button>
+                                    <select
+                                        id="midi-piano-roll-library"
+                                        data-input="shared-midi-library"
+                                    ></select>
+                                </div>
+                                <input
+                                    id="midi-piano-roll-file"
+                                    class="sr-only"
+                                    data-input="midi-file-input"
+                                    type="file"
+                                    accept=".mid,.midi,audio/midi,audio/x-midi"
+                                    tabindex="-1"
+                                />
+                            </div>
+                            <div class="field">
+                                <label for="midi-piano-roll-soundfont">
+                                    SoundFont 音色库
+                                </label>
+                                <div class="control-row">
+                                    <select
+                                        id="midi-piano-roll-soundfont"
+                                        data-setting="shared-soundfont"
+                                        title="选择 SoundFont 音色库，或将 .sf2 / .sf3 文件拖入此页面"
+                                    ></select>
+                                </div>
+                            </div>
+                            <div class="field">
+                                <label for="midi-piano-roll-orientation">
+                                    排列方向
+                                </label>
+                                <div class="control-row">
+                                    <select
+                                        id="midi-piano-roll-orientation"
+                                        data-setting="midi-piano-roll-orientation"
+                                    >
+                                        <option value="horizontal">横向</option>
+                                        <option value="vertical">纵向</option>
+                                    </select>
+                                </div>
+                            </div>
+                        </div>
+                        <p class="practice-note practice-content-column-3">
+                            <span
+                                class="midi-player-status"
+                                data-output="midi-player-status"
+                                role="status"
+                                >请选择内置 MIDI
+                                文件、点击导入本地文件或拖入文件。</span
+                            >
+                            <span
+                                class="soundfont-status"
+                                data-output="soundfont-status"
+                                role="status"
+                                hidden
+                            ></span>
+                        </p>
+                        <div class="practice-buttons">
+                            <button
+                                class="icon-button"
+                                data-action="midi-rewind"
+                                type="button"
+                                aria-label="回到开头"
+                                title="回到开头"
+                                disabled
+                            >
+                                <span aria-hidden="true">⏮</span>
+                            </button>
+
+                            <button
+                                class="icon-button"
+                                data-action="midi-play"
+                                type="button"
+                                aria-label="播放"
+                                title="播放"
+                                aria-pressed="false"
+                                disabled
+                            >
+                                <span aria-hidden="true">⏯</span>
+                            </button>
+                        </div>
+                        <div
+                            class="midi-player-time-row practice-content-column-4"
+                            hidden
+                        >
+                            <span data-output="midi-player-current-time"
+                                >0:00</span
+                            >
+                            <input
+                                class="midi-player-seek"
+                                data-input="shared-midi-seek"
+                                type="range"
+                                min="0"
+                                max="0"
+                                step="1"
+                                value="0"
+                                aria-label="MIDI 播放进度"
+                                disabled
+                            />
+                            <span data-output="midi-player-total-time"
+                                >0:00</span
+                            >
+                        </div>
+                        <div
+                            id="midi-piano-roll"
+                            class="midi-piano-roll practice-content-column-4"
+                            hidden
+                        ></div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Pitch -->
+            <section
+                id="pitch-panel"
+                class="section-panel"
+                data-panel="pitch"
+                hidden
+            >
+                <h2 class="sr-only">音高</h2>
+
+                <div data-mode-panel="placement">
+                    <h3 class="blurb">
+                        先听一个标准参考音，再听一个带有音准偏差的目标音，判断目标音偏低还是偏高。
+                    </h3>
+                    <div class="practice">
+                        <div class="practice-buttons">
+                            <button
+                                class="icon-button"
+                                data-action="pitch-placement-play"
+                                type="button"
+                                aria-label="播放试听"
+                                title="播放"
+                            >
+                                <span aria-hidden="true">▶</span>
+                            </button>
+
+                            <button
+                                class="icon-button"
+                                data-action="global-stop"
+                                type="button"
+                                aria-label="停止所有音频"
+                                title="停止"
+                            >
+                                <span aria-hidden="true">■</span>
+                            </button>
+
+                            <button
+                                class="icon-button auto-refresh"
+                                data-action="pitch-placement-new"
+                                type="button"
+                                aria-label="下一题并播放"
+                                title="下一题并播放"
+                            >
+                                <span aria-hidden="true">↻</span>
+                            </button>
+                        </div>
+
+                        <div class="practice-responses practice-content-column">
+                            <div
+                                class="answer-options segmented-answers"
+                                data-pitch-placement-answers
+                                role="group"
+                                aria-label="音准辨别作答"
+                            >
+                                <button
+                                    class="answer-option"
+                                    type="button"
+                                    data-answer="flat"
+                                    disabled
+                                >
+                                    偏低
+                                </button>
+
+                                <button
+                                    class="answer-option"
+                                    type="button"
+                                    data-answer="sharp"
+                                    disabled
+                                >
+                                    偏高
+                                </button>
+                            </div>
+                        </div>
+
+                        <div
+                            class="practice-result"
+                            data-output="pitch-placement-result"
+                            aria-live="polite"
+                        ></div>
+
+                        <dl class="practice-stats">
+                            <div class="adaptive-status-row">
+                                <dt>自适应</dt>
+                                <dd
+                                    data-output="pitch-placement-adaptive-status"
+                                    aria-live="polite"
+                                ></dd>
+                            </div>
+
+                            <div class="stats-with-action">
+                                <dt>连对</dt>
+
+                                <dd>
+                                    <strong data-output="pitch-placement-streak"
+                                        >0</strong
+                                    >
+
+                                    <button
+                                        class="link-button"
+                                        data-action="pitch-placement-stats-clear"
+                                        type="button"
+                                        title="清除音准辨别统计数据"
+                                    >
+                                        清除
+                                    </button>
+                                </dd>
+                            </div>
+
+                            <div>
+                                <dt>平均误差</dt>
+                                <dd
+                                    data-output="pitch-placement-mean-error"
+                                    data-unit="音分"
+                                >
+                                    0.0 音分
+                                </dd>
+                            </div>
+
+                            <div>
+                                <dt>最佳</dt>
+                                <dd
+                                    data-output="pitch-placement-best"
+                                    data-unit="音分"
+                                >
+                                    --
+                                </dd>
+                            </div>
+                        </dl>
+                    </div>
+                    <div class="settings field-grid">
+                        <h3 class="settings-heading">设置</h3>
+                        <div class="field">
+                            <label for="pitch-placement-note">
+                                基准音 (<span
+                                    data-output="pitch-placement-note-frequency"
+                                ></span
+                                >)
+                            </label>
+
+                            <div class="control-row">
+                                <select
+                                    id="pitch-placement-note"
+                                    data-setting="shared-note"
+                                    data-note="pitch-placement"
+                                ></select>
+                            </div>
+                        </div>
+
+                        <div class="field">
+                            <label for="pitch-placement-waveform">
+                                音色 / 波形
+
+                                <span
+                                    class="info-tip"
+                                    tabindex="0"
+                                    aria-label="钢琴音色包含丰富泛音与自然衰减，更贴近真实乐器听感；正弦波为纯音；三角波包含奇次谐波。"
+                                >
+                                    ⓘ
+                                </span>
+                            </label>
+
+                            <div class="control-row">
+                                <select
+                                    id="pitch-placement-waveform"
+                                    data-setting="shared-timbre"
+                                    data-waveform="pitch-placement"
+                                >
+                                    <option value="piano" selected>钢琴</option>
+                                    <option value="sine">正弦波</option>
+                                    <option value="triangle">三角波</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="field">
+                            <label for="pitch-placement-range-min">
+                                偏差范围（音分）
+
+                                <span
+                                    class="info-tip"
+                                    tabindex="0"
+                                    aria-label="设置最小与最大失谐音分。每题会在此范围内随机偏低或偏高。"
+                                >
+                                    ⓘ
+                                </span>
+                            </label>
+
+                            <div class="range-controls">
+                                <input
+                                    id="pitch-placement-range-min"
+                                    data-setting="pitch-placement-range-min"
+                                    type="number"
+                                    min="0.1"
+                                    max="200"
+                                    step="0.1"
+                                    value="10.0"
+                                    aria-label="最小偏差"
+                                />
+
+                                <span aria-hidden="true">-</span>
+
+                                <input
+                                    id="pitch-placement-range-max"
+                                    data-setting="pitch-placement-range-max"
+                                    type="number"
+                                    min="0.1"
+                                    max="200"
+                                    step="0.1"
+                                    value="50.0"
+                                    aria-label="最大偏差"
+                                />
+                            </div>
+                        </div>
+
+                        <div class="field">
+                            <label for="pitch-placement-duration">
+                                音长（秒）
+                            </label>
+
+                            <div class="control-row">
+                                <input
+                                    id="pitch-placement-duration"
+                                    data-setting="pitch-placement-duration"
+                                    type="number"
+                                    min="0.1"
+                                    max="10"
+                                    step="0.1"
+                                    value="1.0"
+                                />
+                            </div>
+                        </div>
+
+                        <div class="field">
+                            <label for="pitch-placement-interval">
+                                音程
+
+                                <span
+                                    class="info-tip"
+                                    tabindex="0"
+                                    aria-label="在施加音准偏差前，目标音与参考音之间按十二平均律计算的音程距离。"
+                                >
+                                    ⓘ
+                                </span>
+                            </label>
+
+                            <div class="control-row">
+                                <select
+                                    id="pitch-placement-interval"
+                                    data-setting="pitch-placement-interval"
+                                >
+                                    <option value="0" selected>纯一度</option>
+
+                                    <option value="12">纯八度</option>
+
+                                    <option value="7">纯五度</option>
+
+                                    <option value="5">纯四度</option>
+
+                                    <option value="4">大三度</option>
+
+                                    <option value="3">小三度</option>
+
+                                    <option value="2">大二度</option>
+
+                                    <option value="1">小二度</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="field">
+                            <label for="pitch-placement-adaptive">
+                                自适应难度
+
+                                <span
+                                    class="info-tip"
+                                    tabindex="0"
+                                    aria-label="每作答 5 题后，若答对 4 题及以上则收窄音分范围；若答对 2 题及以下则放宽音分范围。"
+                                    >ⓘ</span
+                                >
+                            </label>
+
+                            <div class="control-row">
+                                <select
+                                    id="pitch-placement-adaptive"
+                                    data-setting="shared-adaptive"
+                                >
+                                    <option value="off">关闭</option>
+                                    <option value="on" selected>开启</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Pitch Memory -->
+                <div data-mode-panel="memory" hidden>
+                    <h3 class="blurb">
+                        经过一段延迟后回忆陌生旋律的精确起始音高，或在干扰音序列之后回忆目标音高。本测试不使用音名提示或熟悉旋律。
+                    </h3>
+                    <div class="practice">
+                        <div class="practice-buttons">
+                            <button
+                                class="icon-button"
+                                data-action="pitch-memory-play"
+                                type="button"
+                                aria-label="重听音高记忆刺激音"
+                                title="重听刺激音"
+                                disabled
+                            >
+                                <span aria-hidden="true">▶</span>
+                            </button>
+                            <button
+                                class="icon-button"
+                                data-action="pitch-memory-stop"
+                                type="button"
+                                aria-label="停止音高记忆测试"
+                                title="停止测试"
+                                disabled
+                            >
+                                <span aria-hidden="true">■</span>
+                            </button>
+                            <button
+                                class="icon-button auto-refresh"
+                                data-action="pitch-memory-new"
+                                type="button"
+                                aria-label="新一轮音高记忆测试并播放"
+                                title="新一轮并播放"
+                            >
+                                <span aria-hidden="true">↻</span>
+                            </button>
+                        </div>
+                        <div class="practice-content-column-3">
+                            <p
+                                class="practice-status"
+                                data-output="pitch-memory-status"
+                                aria-live="polite"
+                            >
+                                准备就绪，请开始新一轮测试。
+                            </p>
+                            <p class="practice-note">
+                                麦克风作答会匹配最接近的八度。在 ±50
+                                音分内微调滑块会保持八度匹配；大幅调整则直接使用所选音高。
+                            </p>
+
+                            <div id="pitch-memory-pitch-response" hidden>
+                                <label for="pitch-memory-pitch">
+                                    作答音高 (<span
+                                        data-output="pitch-memory-response-pitch"
+                                    ></span
+                                    >)
+                                    <span
+                                        class="info-tip"
+                                        tabindex="0"
+                                        aria-label="可通过麦克风唱出、哼鸣或演奏音高以移动滑块，必要时也可手动微调。滑块为连续频率调节，不会自动吸附至音名。"
+                                    >
+                                        ⓘ
+                                    </span>
+                                </label>
+                                <div class="pitch-memory-pitch-scale">
+                                    <input
+                                        id="pitch-memory-pitch"
+                                        data-input="pitch-memory-pitch"
+                                        type="range"
+                                        step="any"
+                                    />
+                                    <span class="pitch-memory-pitch-markers">
+                                        <span
+                                            class="pitch-memory-pitch-marker state-background is-target"
+                                            data-output="pitch-memory-target-marker"
+                                            title="目标音高"
+                                            hidden
+                                        ></span>
+                                        <span
+                                            class="pitch-memory-pitch-marker state-background"
+                                            data-output="pitch-memory-response-marker"
+                                            title="你的作答"
+                                            hidden
+                                        ></span>
+                                    </span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div
+                            id="pitch-memory-response-actions"
+                            class="practice-responses practice-content-column"
+                            hidden
+                        >
+                            <div class="response-actions">
+                                <button
+                                    data-action="pitch-memory-response-play"
+                                    type="button"
+                                    title="播放当前所选的作答音高"
+                                    disabled
+                                >
+                                    试听
+                                </button>
+                                <button
+                                    data-action="pitch-memory-response-stop"
+                                    type="button"
+                                    title="停止作答音"
+                                    disabled
+                                >
+                                    停止
+                                </button>
+                                <button
+                                    data-action="pitch-memory-submit"
+                                    type="button"
+                                    title="提交核对并显示目标音高"
+                                    disabled
+                                >
+                                    核对
+                                </button>
+                            </div>
+                        </div>
+
+                        <div
+                            class="practice-result"
+                            data-output="pitch-memory-result"
+                            aria-live="polite"
+                        ></div>
+
+                        <dl class="practice-stats">
+                            <div class="stats-with-action">
+                                <dt>连对</dt>
+                                <dd>
+                                    <strong data-output="pitch-memory-streak"
+                                        >0</strong
+                                    >
+                                    <button
+                                        class="link-button"
+                                        data-action="pitch-memory-stats-clear"
+                                        type="button"
+                                        title="清除音高记忆统计数据"
+                                    >
+                                        清除
+                                    </button>
+                                </dd>
+                            </div>
+                            <div>
+                                <dt>平均误差</dt>
+                                <dd
+                                    data-output="pitch-memory-mean-error"
+                                    data-unit="音分"
+                                >
+                                    --
+                                </dd>
+                            </div>
+                            <div>
+                                <dt>最佳</dt>
+                                <dd
+                                    data-output="pitch-memory-best"
+                                    data-unit="音分"
+                                >
+                                    --
+                                </dd>
+                            </div>
+                        </dl>
+                    </div>
+                    <div class="settings field-grid">
+                        <h3 class="settings-heading">设置</h3>
+                        <div class="field">
+                            <label for="pitch-memory-type">
+                                类型
+                                <span
+                                    class="info-tip"
+                                    tabindex="0"
+                                    aria-label="“陌生旋律”测试在延迟后回忆陌生旋律的起始音高；“干扰音列”测试在无关音高干扰后回忆目标单音。"
+                                >
+                                    ⓘ
+                                </span>
+                            </label>
+                            <div class="control-row">
+                                <select
+                                    id="pitch-memory-type"
+                                    data-setting="pitch-memory-type"
+                                >
+                                    <option value="novel">陌生旋律</option>
+                                    <option value="interference">
+                                        干扰音列
+                                    </option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="field" data-pitch-memory-type="novel">
+                            <label for="pitch-memory-delay">
+                                回忆延迟
+                                <span
+                                    class="info-tip"
+                                    tabindex="0"
+                                    aria-label="设置旋律播放完成后的等待延迟时间。延迟中的测试进度会保存在当前浏览器中。"
+                                >
+                                    ⓘ
+                                </span>
+                            </label>
+                            <div class="control-row">
+                                <select
+                                    id="pitch-memory-delay"
+                                    data-setting="pitch-memory-delay"
+                                >
+                                    <option value="10">10 秒</option>
+                                    <option value="60">1 分钟</option>
+                                    <option value="3600">1 小时</option>
+                                    <option value="86400">1 天</option>
+                                    <option value="604800">1 周</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div
+                            class="field"
+                            data-pitch-memory-type="interference"
+                            hidden
+                        >
+                            <label for="pitch-memory-distractors">
+                                干扰音数量
+                                <span
+                                    class="info-tip"
+                                    tabindex="0"
+                                    aria-label="设置在目标音与作答之间播放多少个无关干扰音，数量越多干扰越强。"
+                                >
+                                    ⓘ
+                                </span>
+                            </label>
+                            <div class="control-row">
+                                <select
+                                    id="pitch-memory-distractors"
+                                    data-setting="pitch-memory-distractors"
+                                >
+                                    <option value="0">0</option>
+                                    <option value="11">11</option>
+                                    <option value="31" selected>31</option>
+                                    <option value="71">71</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Match -->
+            <section
+                id="match-panel"
+                class="section-panel"
+                data-panel="match"
+                hidden
+            >
+                <h2 class="sr-only">听音</h2>
+                <div data-mode-panel="target">
+                    <h3 class="blurb">
+                        依次试听各个选项，找出与所选参考音完全一致的音高。
+                    </h3>
+                    <div class="practice">
+                        <div class="practice-buttons">
+                            <button
+                                class="icon-button"
+                                data-action="global-stop"
+                                type="button"
+                                aria-label="停止所有音频"
+                                title="停止"
+                            >
+                                <span aria-hidden="true">■</span>
+                            </button>
+
+                            <button
+                                class="icon-button auto-refresh"
+                                data-action="match-target-new"
+                                type="button"
+                                aria-label="换一组新选项"
+                                title="换一组新选项"
+                            >
+                                <span aria-hidden="true">↻</span>
+                            </button>
+                        </div>
+
+                        <div
+                            class="practice-responses answer-list practice-content-column-2"
+                            data-match-target-answers
+                        ></div>
+
+                        <dl class="practice-stats">
+                            <div class="adaptive-status-row">
+                                <dt>自适应</dt>
+                                <dd
+                                    data-output="match-target-adaptive-status"
+                                    aria-live="polite"
+                                ></dd>
+                            </div>
+
+                            <div class="stats-with-action">
+                                <dt>连对</dt>
+
+                                <dd>
+                                    <strong data-output="match-target-streak"
+                                        >0</strong
+                                    >
+
+                                    <button
+                                        class="link-button"
+                                        data-action="match-target-stats-clear"
+                                        type="button"
+                                        title="清除目标匹配统计数据"
+                                    >
+                                        清除
+                                    </button>
+                                </dd>
+                            </div>
+
+                            <div>
+                                <dt>平均误差</dt>
+                                <dd
+                                    data-output="match-target-mean-error"
+                                    data-unit="音分"
+                                >
+                                    0.0 音分
+                                </dd>
+                            </div>
+                            <div>
+                                <dt>最佳</dt>
+                                <dd
+                                    data-output="match-target-best"
+                                    data-unit="音分"
+                                >
+                                    --
+                                </dd>
+                            </div>
+                        </dl>
+                    </div>
+                    <div class="settings field-grid">
+                        <h3 class="settings-heading">设置</h3>
+                        <div class="field">
+                            <label for="match-target-note">
+                                音符 (<span
+                                    data-output="match-target-note-frequency"
+                                ></span
+                                >)
+                            </label>
+
+                            <div class="control-row">
+                                <select
+                                    id="match-target-note"
+                                    data-setting="shared-note"
+                                    data-note="match-target"
+                                ></select>
+                            </div>
+                        </div>
+
+                        <div class="field">
+                            <label for="match-target-waveform">
+                                音色 / 波形
+
+                                <span
+                                    class="info-tip"
+                                    tabindex="0"
+                                    aria-label="钢琴音色包含丰富泛音与自然衰减，更贴近真实乐器听感；正弦波为纯音；三角波包含奇次谐波。"
+                                >
+                                    ⓘ
+                                </span>
+                            </label>
+
+                            <div class="control-row">
+                                <select
+                                    id="match-target-waveform"
+                                    data-setting="shared-timbre"
+                                    data-waveform="match-target"
+                                >
+                                    <option value="piano" selected>钢琴</option>
+                                    <option value="sine">正弦波</option>
+                                    <option value="triangle">三角波</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="field">
+                            <label for="match-target-range-min">
+                                偏差范围（音分）
+
+                                <span
+                                    class="info-tip"
+                                    tabindex="0"
+                                    aria-label="设置干扰选项与目标音高之间的最小和最大音分偏差。"
+                                >
+                                    ⓘ
+                                </span>
+                            </label>
+
+                            <div class="range-controls">
+                                <input
+                                    id="match-target-range-min"
+                                    data-setting="match-target-range-min"
+                                    type="number"
+                                    min="0.1"
+                                    max="1200"
+                                    step="0.1"
+                                    value="10.0"
+                                    aria-label="最小偏差"
+                                />
+
+                                <span aria-hidden="true">-</span>
+
+                                <input
+                                    id="match-target-range-max"
+                                    data-setting="match-target-range-max"
+                                    type="number"
+                                    min="0.1"
+                                    max="1200"
+                                    step="0.1"
+                                    value="50.0"
+                                    aria-label="最大偏差"
+                                />
+                            </div>
+                        </div>
+
+                        <div class="field">
+                            <label for="match-target-duration">
+                                音长（秒）
+                            </label>
+
+                            <div class="control-row">
+                                <input
+                                    id="match-target-duration"
+                                    data-setting="match-target-duration"
+                                    type="number"
+                                    min="0.1"
+                                    max="10"
+                                    step="0.1"
+                                    value="1.0"
+                                />
+                            </div>
+                        </div>
+
+                        <div class="field">
+                            <label for="match-target-count">
+                                选项数
+
+                                <span
+                                    class="info-tip"
+                                    tabindex="0"
+                                    aria-label="设置选项个数，其中有且仅有一个为所选的目标参考音。"
+                                >
+                                    ⓘ
+                                </span>
+                            </label>
+
+                            <div class="control-row">
+                                <select
+                                    id="match-target-count"
+                                    data-setting="match-target-count"
+                                >
+                                    <option value="2">2</option>
+                                    <option value="3">3</option>
+                                    <option value="4">4</option>
+                                    <option value="5" selected>5</option>
+                                    <option value="6">6</option>
+
+                                    <option value="7">7</option>
+
+                                    <option value="8">8</option>
+                                    <option value="9">9</option>
+                                    <option value="10">10</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="field">
+                            <label for="match-target-adaptive">
+                                自适应难度
+
+                                <span
+                                    class="info-tip"
+                                    tabindex="0"
+                                    aria-label="每作答 5 题后，若答对 4 题及以上则收窄音分范围；若答对 2 题及以下则放宽音分范围。"
+                                    >ⓘ</span
+                                >
+                            </label>
+
+                            <div class="control-row">
+                                <select
+                                    id="match-target-adaptive"
+                                    data-setting="shared-adaptive"
+                                >
+                                    <option value="off">关闭</option>
+                                    <option value="on" selected>开启</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div data-mode-panel="identification" hidden>
+                    <h3 class="blurb">
+                        在没有参考音的情况下聆听单音并辨认其音名。八度高低不影响作答。
+                    </h3>
+                    <div class="practice">
+                        <div class="practice-buttons">
+                            <button
+                                class="icon-button"
+                                data-action="match-identification-play"
+                                type="button"
+                                aria-label="播放音符"
+                                title="播放"
+                            >
+                                <span aria-hidden="true">▶</span>
+                            </button>
+
+                            <button
+                                class="icon-button"
+                                data-action="global-stop"
+                                type="button"
+                                aria-label="停止音符"
+                                title="停止"
+                            >
+                                <span aria-hidden="true">■</span>
+                            </button>
+
+                            <button
+                                class="icon-button auto-refresh"
+                                data-action="match-identification-new"
+                                type="button"
+                                aria-label="下一题并播放"
+                                title="下一题并播放"
+                            >
+                                <span aria-hidden="true">↻</span>
+                            </button>
+                        </div>
+
+                        <div class="practice-responses practice-content-column">
+                            <div
+                                class="answer-options answer-grid"
+                                data-match-identification-answers
+                                role="group"
+                                aria-label="音名"
+                            ></div>
+                        </div>
+
+                        <div
+                            class="practice-result"
+                            data-output="match-identification-result"
+                            aria-live="polite"
+                        ></div>
+
+                        <dl class="practice-stats">
+                            <div class="stats-with-action">
+                                <dt>连对</dt>
+                                <dd>
+                                    <strong
+                                        data-output="match-identification-streak"
+                                        >0</strong
+                                    >
+                                    <button
+                                        class="link-button"
+                                        data-action="match-identification-stats-clear"
+                                        type="button"
+                                        title="清除绝对音名听辨统计数据"
+                                    >
+                                        清除
+                                    </button>
+                                </dd>
+                            </div>
+
+                            <div>
+                                <dt>准确率</dt>
+                                <dd data-output="match-identification-accuracy">
+                                    0%
+                                </dd>
+                            </div>
+                            <div>
+                                <dt>最佳</dt>
+                                <dd data-output="match-identification-best">
+                                    --
+                                </dd>
+                            </div>
+                        </dl>
+                    </div>
+                    <div class="settings field-grid">
+                        <h3 class="settings-heading">设置</h3>
+                        <div class="field">
+                            <label for="match-identification-octave"
+                                >八度</label
+                            >
+                            <div class="control-row">
+                                <select
+                                    id="match-identification-octave"
+                                    data-setting="match-identification-octave"
+                                >
+                                    <option value="random">随机 (3–5)</option>
+                                    <option value="3">3</option>
+                                    <option value="4">4</option>
+                                    <option value="5">5</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="field">
+                            <label for="match-identification-waveform"
+                                >音色 / 波形
+                                <span
+                                    class="info-tip"
+                                    tabindex="0"
+                                    aria-label="钢琴音色调用内置采样音色库（GeneralUser-GS），更接近真实乐器听感；正弦波为纯音；三角波包含奇次谐波。"
+                                    >ⓘ</span
+                                >
+                            </label>
+                            <div class="control-row">
+                                <select
+                                    id="match-identification-waveform"
+                                    data-setting="shared-timbre"
+                                    data-waveform="match-identification"
+                                >
+                                    <option value="piano" selected>钢琴</option>
+                                    <option value="sine">正弦波</option>
+                                    <option value="triangle">三角波</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="field">
+                            <label for="match-identification-duration"
+                                >音长（秒）</label
+                            >
+                            <div class="control-row">
+                                <input
+                                    id="match-identification-duration"
+                                    data-setting="match-identification-duration"
+                                    type="number"
+                                    min="0.1"
+                                    max="10"
+                                    step="0.1"
+                                    value="1.0"
+                                />
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div data-mode-panel="melody" hidden>
+                    <h3 class="blurb">
+                        聆听一段连续旋律（如 do re mi
+                        do），按顺序选出对应的唱名或音名。
+                    </h3>
+
+                    <div class="practice">
+                        <div class="practice-buttons">
+                            <button
+                                class="icon-button"
+                                data-action="match-melody-play"
+                                type="button"
+                                aria-label="播放旋律"
+                                title="播放旋律"
+                            >
+                                <span aria-hidden="true">▶</span>
+                            </button>
+
+                            <button
+                                class="icon-button"
+                                data-action="global-stop"
+                                type="button"
+                                aria-label="停止播放"
+                                title="停止"
+                            >
+                                <span aria-hidden="true">■</span>
+                            </button>
+
+                            <button
+                                class="icon-button auto-refresh"
+                                data-action="match-melody-new"
+                                type="button"
+                                aria-label="下一题并播放"
+                                title="下一题并播放"
+                            >
+                                <span aria-hidden="true">↻</span>
+                            </button>
+                        </div>
+
+                        <p
+                            class="practice-status"
+                            data-output="match-melody-status"
+                        ></p>
+
+                        <div
+                            class="practice-responses practice-content-column-2"
+                        >
+                            <div
+                                class="melody-sequence"
+                                data-match-melody-sequence
+                                role="group"
+                                aria-label="已选旋律序列"
+                            ></div>
+
+                            <div class="melody-toolbar">
+                                <button
+                                    type="button"
+                                    data-action="match-melody-reference"
+                                >
+                                    重听主音 Do
+                                </button>
+                                <button
+                                    type="button"
+                                    data-action="match-melody-backspace"
+                                >
+                                    退格
+                                </button>
+                                <button
+                                    type="button"
+                                    data-action="match-melody-clear"
+                                >
+                                    清空
+                                </button>
+                                <button
+                                    type="button"
+                                    class="melody-submit"
+                                    data-action="match-melody-submit"
+                                    disabled
+                                >
+                                    核对答案
+                                </button>
+                            </div>
+
+                            <div
+                                class="answer-options melody-answer-grid"
+                                data-match-melody-answers
+                                role="group"
+                                aria-label="唱名或音名选项"
+                            ></div>
+                        </div>
+
+                        <div
+                            class="practice-result"
+                            data-output="match-melody-result"
+                            aria-live="polite"
+                        ></div>
+
+                        <dl class="practice-stats">
+                            <div class="stats-with-action">
+                                <dt>连对</dt>
+                                <dd>
+                                    <strong data-output="match-melody-streak"
+                                        >0</strong
+                                    >
+                                    <button
+                                        class="link-button"
+                                        data-action="match-melody-stats-clear"
+                                        type="button"
+                                        title="清除连续听辨统计数据"
+                                    >
+                                        清除
+                                    </button>
+                                </dd>
+                            </div>
+
+                            <div>
+                                <dt>准确率</dt>
+                                <dd data-output="match-melody-accuracy">0%</dd>
+                            </div>
+                            <div>
+                                <dt>最佳</dt>
+                                <dd data-output="match-melody-best">--</dd>
+                            </div>
+                        </dl>
+                    </div>
+                    <div class="settings field-grid">
+                        <h3 class="settings-heading">设置</h3>
+                        <div class="field">
+                            <label for="match-melody-notation">标注方式</label>
+                            <div class="control-row">
+                                <select
+                                    id="match-melody-notation"
+                                    data-setting="match-melody-notation"
+                                >
+                                    <option value="solfege" selected>
+                                        唱名（do re mi）
+                                    </option>
+                                    <option value="note">音名（C D E）</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="field">
+                            <label for="match-melody-scale">音阶范围</label>
+                            <div class="control-row">
+                                <select
+                                    id="match-melody-scale"
+                                    data-setting="match-melody-scale"
+                                >
+                                    <option value="major" selected>
+                                        自然大调（7 音）
+                                    </option>
+                                    <option value="pentatonic">
+                                        五声音阶（5 音）
+                                    </option>
+                                    <option value="chromatic">
+                                        半音阶（12 音）
+                                    </option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="field">
+                            <label for="match-melody-reference"
+                                >调性参考
+                                <span
+                                    class="info-tip"
+                                    tabindex="0"
+                                    aria-label="先听主和弦与主音有助于建立调感（Do 基准），避免盲猜绝对音高；进阶可设为无参考音。"
+                                    >ⓘ</span
+                                >
+                            </label>
+                            <div class="control-row">
+                                <select
+                                    id="match-melody-reference"
+                                    data-setting="match-melody-reference"
+                                >
+                                    <option value="cadence" selected>
+                                        主和弦 + 主音（建立调感）
+                                    </option>
+                                    <option value="tonic">仅主音（Do）</option>
+                                    <option value="none">无参考音</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="field">
+                            <label for="match-melody-key">调式中心</label>
+                            <div class="control-row">
+                                <select
+                                    id="match-melody-key"
+                                    data-setting="match-melody-key"
+                                >
+                                    <option value="C" selected>
+                                        固定 C 大调（C4）
+                                    </option>
+                                    <option value="random">
+                                        随机大调（练相对音感）
+                                    </option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="field">
+                            <label for="match-melody-length">音符数量</label>
+                            <div class="control-row">
+                                <select
+                                    id="match-melody-length"
+                                    data-setting="match-melody-length"
+                                >
+                                    <option value="3">3 音</option>
+                                    <option value="4" selected>4 音</option>
+                                    <option value="5">5 音</option>
+                                    <option value="6">6 音</option>
+                                    <option value="8">8 音</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="field">
+                            <label for="match-melody-waveform"
+                                >音色 / 波形
+                                <span
+                                    class="info-tip"
+                                    tabindex="0"
+                                    aria-label="钢琴音色调用内置采样音色库（GeneralUser-GS），更接近真实乐器听感；正弦波为纯音；三角波包含奇次谐波。"
+                                    >ⓘ</span
+                                >
+                            </label>
+                            <div class="control-row">
+                                <select
+                                    id="match-melody-waveform"
+                                    data-setting="shared-timbre"
+                                    data-waveform="match-melody"
+                                >
+                                    <option value="piano" selected>钢琴</option>
+                                    <option value="sine">正弦波</option>
+                                    <option value="triangle">三角波</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="field">
+                            <label for="match-melody-duration"
+                                >单音时长（秒）</label
+                            >
+                            <div class="control-row">
+                                <input
+                                    id="match-melody-duration"
+                                    data-setting="match-melody-duration"
+                                    type="number"
+                                    min="0.2"
+                                    max="2.0"
+                                    step="0.1"
+                                    value="0.5"
+                                />
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Intervals -->
+            <section
+                id="interval-panel"
+                class="section-panel"
+                data-panel="interval"
+                hidden
+            >
+                <h2 class="sr-only">音程</h2>
+                <div data-mode-panel="recognition">
+                    <h3 class="blurb">
+                        聆听两个音符，识别它们之间的音高跨度（音程）。
+                    </h3>
+
+                    <div class="practice">
+                        <div class="practice-buttons">
+                            <button
+                                class="icon-button"
+                                data-action="interval-recognition-play"
+                                type="button"
+                                aria-label="播放音程"
+                                title="播放音程"
+                            >
+                                <span aria-hidden="true">▶</span>
+                            </button>
+                            <button
+                                class="icon-button"
+                                data-action="global-stop"
+                                type="button"
+                                aria-label="停止音程"
+                                title="停止"
+                            >
+                                <span aria-hidden="true">■</span>
+                            </button>
+                            <button
+                                class="icon-button auto-refresh"
+                                data-action="interval-recognition-new"
+                                type="button"
+                                aria-label="下一题并播放"
+                                title="下一题并播放"
+                            >
+                                <span aria-hidden="true">↻</span>
+                            </button>
+                        </div>
+
+                        <div class="practice-responses">
+                            <div
+                                class="answer-options answer-grid"
+                                data-interval-answers="recognition"
+                                role="group"
+                                aria-label="音程"
+                            ></div>
+                        </div>
+
+                        <div
+                            class="practice-result"
+                            data-output="interval-recognition-result"
+                            aria-live="polite"
+                        ></div>
+
+                        <dl class="practice-stats">
+                            <div class="adaptive-status-row">
+                                <dt>自适应</dt>
+                                <dd
+                                    data-output="interval-recognition-adaptive-status"
+                                    aria-live="polite"
+                                ></dd>
+                            </div>
+                            <div class="stats-with-action">
+                                <dt>连对</dt>
+                                <dd>
+                                    <strong
+                                        data-output="interval-recognition-streak"
+                                        >0</strong
+                                    >
+                                    <button
+                                        class="link-button"
+                                        data-action="interval-recognition-stats-clear"
+                                        type="button"
+                                        title="清除音程识别统计数据"
+                                    >
+                                        清除
+                                    </button>
+                                </dd>
+                            </div>
+                            <div>
+                                <dt>准确率</dt>
+                                <dd data-output="interval-recognition-accuracy">
+                                    0%
+                                </dd>
+                            </div>
+                            <div>
+                                <dt>最佳</dt>
+                                <dd data-output="interval-recognition-best">
+                                    --
+                                </dd>
+                            </div>
+                        </dl>
+                    </div>
+
+                    <div class="settings field-grid">
+                        <h3 class="settings-heading">设置</h3>
+                        <div class="field">
+                            <label for="interval-recognition-level">
+                                音程集合
+
+                                <span
+                                    class="info-tip"
+                                    tabindex="0"
+                                    aria-label="控制出题与识别选项所包含的音程范围。"
+                                >
+                                    ⓘ
+                                </span>
+                            </label>
+                            <div class="control-row">
+                                <select
+                                    id="interval-recognition-level"
+                                    data-setting="shared-interval-set"
+                                >
+                                    <option value="starter" selected>
+                                        初级 - 4 种
+                                    </option>
+                                    <option value="common">常用 - 8 种</option>
+                                    <option value="all">全部 - 13 种</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="field">
+                            <label for="interval-recognition-direction"
+                                >方向</label
+                            >
+                            <div class="control-row">
+                                <select
+                                    id="interval-recognition-direction"
+                                    data-setting="shared-interval-direction"
+                                >
+                                    <option value="random" selected>
+                                        随机
+                                    </option>
+                                    <option value="ascending">上行</option>
+                                    <option value="descending">下行</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="field">
+                            <label for="interval-recognition-adaptive">
+                                自适应难度
+
+                                <span
+                                    class="info-tip"
+                                    tabindex="0"
+                                    aria-label="每作答 5 题后，若答对 4 题及以上则扩大音程集合；若答对 2 题及以下则缩小音程集合。"
+                                    >ⓘ</span
+                                >
+                            </label>
+
+                            <div class="control-row">
+                                <select
+                                    id="interval-recognition-adaptive"
+                                    data-setting="shared-adaptive"
+                                >
+                                    <option value="off">关闭</option>
+                                    <option value="on" selected>开启</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="field">
+                            <label for="interval-recognition-waveform">
+                                音色 / 波形
+
+                                <span
+                                    class="info-tip"
+                                    tabindex="0"
+                                    aria-label="钢琴音色调用内置采样音色库（GeneralUser-GS），更接近真实乐器听感；正弦波为纯音；三角波包含奇次谐波。"
+                                >
+                                    ⓘ
+                                </span>
+                            </label>
+                            <div class="control-row">
+                                <select
+                                    id="interval-recognition-waveform"
+                                    data-setting="shared-timbre"
+                                    data-waveform="interval-recognition"
+                                >
+                                    <option value="piano" selected>钢琴</option>
+                                    <option value="sine">正弦波</option>
+                                    <option value="triangle">三角波</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="field">
+                            <label for="interval-recognition-duration">
+                                单音时长（秒）
+                            </label>
+                            <div class="control-row">
+                                <input
+                                    id="interval-recognition-duration"
+                                    data-setting="shared-interval-duration"
+                                    type="number"
+                                    min="0.1"
+                                    max="3"
+                                    step="0.1"
+                                    value="0.7"
+                                />
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div data-mode-panel="construction" hidden>
+                    <h3 class="blurb">
+                        根据给定的起始音，向上或向下构建指定的音程。
+                    </h3>
+
+                    <div class="practice">
+                        <div class="practice-buttons">
+                            <button
+                                class="icon-button"
+                                data-action="interval-construction-play"
+                                type="button"
+                                aria-label="播放音程"
+                                title="播放音程"
+                            >
+                                <span aria-hidden="true">▶</span>
+                            </button>
+                            <button
+                                class="icon-button"
+                                data-action="global-stop"
+                                type="button"
+                                aria-label="停止音程"
+                                title="停止"
+                            >
+                                <span aria-hidden="true">■</span>
+                            </button>
+                            <button
+                                class="icon-button auto-refresh"
+                                data-action="interval-construction-new"
+                                type="button"
+                                aria-label="下一题并播放"
+                                title="下一题并播放"
+                            >
+                                <span aria-hidden="true">↻</span>
+                            </button>
+                        </div>
+
+                        <div class="practice-responses">
+                            <div
+                                class="answer-prompt"
+                                data-output="interval-construction-prompt"
+                            ></div>
+                            <div
+                                class="answer-options answer-grid"
+                                data-interval-answers="construction"
+                                role="group"
+                                aria-label="音程"
+                            ></div>
+                        </div>
+
+                        <div
+                            class="practice-result"
+                            data-output="interval-construction-result"
+                            aria-live="polite"
+                        ></div>
+
+                        <dl class="practice-stats">
+                            <div class="adaptive-status-row">
+                                <dt>自适应</dt>
+                                <dd
+                                    data-output="interval-construction-adaptive-status"
+                                    aria-live="polite"
+                                ></dd>
+                            </div>
+                            <div class="stats-with-action">
+                                <dt>连对</dt>
+                                <dd>
+                                    <strong
+                                        data-output="interval-construction-streak"
+                                        >0</strong
+                                    >
+                                    <button
+                                        class="link-button"
+                                        data-action="interval-construction-stats-clear"
+                                        type="button"
+                                        title="清除音程构建统计数据"
+                                    >
+                                        清除
+                                    </button>
+                                </dd>
+                            </div>
+                            <div>
+                                <dt>准确率</dt>
+                                <dd
+                                    data-output="interval-construction-accuracy"
+                                >
+                                    0%
+                                </dd>
+                            </div>
+                            <div>
+                                <dt>最佳</dt>
+                                <dd data-output="interval-construction-best">
+                                    --
+                                </dd>
+                            </div>
+                        </dl>
+                    </div>
+
+                    <div class="settings field-grid">
+                        <h3 class="settings-heading">设置</h3>
+                        <div class="field">
+                            <label for="interval-construction-level">
+                                音程集合
+
+                                <span
+                                    class="info-tip"
+                                    tabindex="0"
+                                    aria-label="控制可出题的音程范围。音程构建模式始终提供全部 13 个目标音名选项。"
+                                >
+                                    ⓘ
+                                </span>
+                            </label>
+                            <div class="control-row">
+                                <select
+                                    id="interval-construction-level"
+                                    data-setting="shared-interval-set"
+                                >
+                                    <option value="starter" selected>
+                                        初级 - 4 种
+                                    </option>
+                                    <option value="common">常用 - 8 种</option>
+                                    <option value="all">全部 - 13 种</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="field">
+                            <label for="interval-construction-direction"
+                                >方向</label
+                            >
+                            <div class="control-row">
+                                <select
+                                    id="interval-construction-direction"
+                                    data-setting="shared-interval-direction"
+                                >
+                                    <option value="random" selected>
+                                        随机
+                                    </option>
+                                    <option value="ascending">上行</option>
+                                    <option value="descending">下行</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="field">
+                            <label for="interval-construction-adaptive">
+                                自适应难度
+
+                                <span
+                                    class="info-tip"
+                                    tabindex="0"
+                                    aria-label="每作答 5 题后，若答对 4 题及以上则扩大音程集合；若答对 2 题及以下则缩小音程集合。"
+                                    >ⓘ</span
+                                >
+                            </label>
+
+                            <div class="control-row">
+                                <select
+                                    id="interval-construction-adaptive"
+                                    data-setting="shared-adaptive"
+                                >
+                                    <option value="off">关闭</option>
+                                    <option value="on" selected>开启</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="field">
+                            <label for="interval-construction-waveform">
+                                音色 / 波形
+
+                                <span
+                                    class="info-tip"
+                                    tabindex="0"
+                                    aria-label="钢琴音色调用内置采样音色库（GeneralUser-GS），更接近真实乐器听感；正弦波为纯音；三角波包含奇次谐波。"
+                                >
+                                    ⓘ
+                                </span>
+                            </label>
+                            <div class="control-row">
+                                <select
+                                    id="interval-construction-waveform"
+                                    data-setting="shared-timbre"
+                                    data-waveform="interval-construction"
+                                >
+                                    <option value="piano" selected>钢琴</option>
+                                    <option value="sine">正弦波</option>
+                                    <option value="triangle">三角波</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="field">
+                            <label for="interval-construction-duration">
+                                单音时长（秒）
+                            </label>
+                            <div class="control-row">
+                                <input
+                                    id="interval-construction-duration"
+                                    data-setting="shared-interval-duration"
+                                    type="number"
+                                    min="0.1"
+                                    max="3"
+                                    step="0.1"
+                                    value="0.7"
+                                />
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <details class="practice-guide">
+                    <summary>音程名称说明</summary>
+                    <p>
+                        音程表示两个音符之间的音高距离。1
+                        个半音等于钢琴键盘上相邻两键（包含黑键）的距离。无论起始音在何处、向上还是向下移动，该半音数距离都保持不变。部分音高存在等音异名（例如
+                        F♯ 与
+                        G♭），在乐理记谱中具体使用哪一种写法由音程决定，尽管它们实际音响完全相同；三全音则两种写法皆可。
+                    </p>
+                    <table class="interval-guide-table">
+                        <thead>
+                            <tr>
+                                <th scope="col">音程</th>
+                                <th scope="col">半音数</th>
+                                <th scope="col">示例</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <th scope="row">纯一度</th>
+                                <td>0</td>
+                                <td>C → C</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">小二度</th>
+                                <td>1</td>
+                                <td>C → D♭</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">大二度</th>
+                                <td>2</td>
+                                <td>C → D</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">小三度</th>
+                                <td>3</td>
+                                <td>C → E♭</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">大三度</th>
+                                <td>4</td>
+                                <td>C → E</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">纯四度</th>
+                                <td>5</td>
+                                <td>C → F</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">三全音</th>
+                                <td>6</td>
+                                <td>C → F♯ / G♭</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">纯五度</th>
+                                <td>7</td>
+                                <td>C → G</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">小六度</th>
+                                <td>8</td>
+                                <td>C → A♭</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">大六度</th>
+                                <td>9</td>
+                                <td>C → A</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">小七度</th>
+                                <td>10</td>
+                                <td>C → B♭</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">大七度</th>
+                                <td>11</td>
+                                <td>C → B</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">纯八度</th>
+                                <td>12</td>
+                                <td>C → 高八度 C</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </details>
+            </section>
+
+            <!-- Chords -->
+            <section
+                id="chord-quality-panel"
+                class="section-panel"
+                data-panel="chord"
+                hidden
+            >
+                <h2 class="sr-only">和弦</h2>
+                <div data-mode-panel="quality">
+                    <h3 class="blurb">聆听一个三和弦，辨别其和弦性质。</h3>
+
+                    <div class="practice">
+                        <div class="practice-buttons">
+                            <button
+                                class="icon-button"
+                                data-action="chord-quality-play"
+                                type="button"
+                                aria-label="播放和弦"
+                                title="播放"
+                            >
+                                <span aria-hidden="true">▶</span>
+                            </button>
+
+                            <button
+                                class="icon-button"
+                                data-action="global-stop"
+                                type="button"
+                                aria-label="停止和弦"
+                                title="停止"
+                            >
+                                <span aria-hidden="true">■</span>
+                            </button>
+
+                            <button
+                                class="icon-button auto-refresh"
+                                data-action="chord-quality-new"
+                                type="button"
+                                aria-label="下一题并播放"
+                                title="下一题并播放"
+                            >
+                                <span aria-hidden="true">↻</span>
+                            </button>
+                        </div>
+
+                        <div class="practice-responses practice-content-column">
+                            <div
+                                class="answer-options answer-grid"
+                                data-chord-quality-answers
+                                role="group"
+                                aria-label="和弦性质"
+                            ></div>
+                        </div>
+
+                        <div
+                            class="practice-result"
+                            data-output="chord-quality-result"
+                            aria-live="polite"
+                        ></div>
+
+                        <dl class="practice-stats">
+                            <div class="stats-with-action">
+                                <dt>连对</dt>
+                                <dd>
+                                    <strong data-output="chord-quality-streak"
+                                        >0</strong
+                                    >
+                                    <button
+                                        class="link-button"
+                                        data-action="chord-quality-stats-clear"
+                                        type="button"
+                                        title="清除和弦性质统计数据"
+                                    >
+                                        清除
+                                    </button>
+                                </dd>
+                            </div>
+
+                            <div>
+                                <dt>准确率</dt>
+                                <dd data-output="chord-quality-accuracy">0%</dd>
+                            </div>
+                            <div>
+                                <dt>最佳</dt>
+                                <dd data-output="chord-quality-best">--</dd>
+                            </div>
+                        </dl>
+                    </div>
+                    <div class="settings field-grid">
+                        <h3 class="settings-heading">设置</h3>
+                        <div class="field">
+                            <label for="chord-quality-waveform">
+                                音色 / 波形
+
+                                <span
+                                    class="info-tip"
+                                    tabindex="0"
+                                    aria-label="钢琴音色调用内置采样音色库（GeneralUser-GS），更接近真实乐器听感；正弦波为纯音；三角波包含奇次谐波。"
+                                >
+                                    ⓘ
+                                </span>
+                            </label>
+
+                            <div class="control-row">
+                                <select
+                                    id="chord-quality-waveform"
+                                    data-setting="shared-timbre"
+                                    data-waveform="chord-quality"
+                                >
+                                    <option value="piano" selected>钢琴</option>
+                                    <option value="sine">正弦波</option>
+                                    <option value="triangle">三角波</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="field">
+                            <label for="chord-quality-playback">
+                                播放方式
+
+                                <span
+                                    class="info-tip"
+                                    tabindex="0"
+                                    aria-label="“同时发声”会一起奏响所有和弦音；“上行分解”从低音到高音依次奏响；“下行分解”从高音到低音依次奏响。"
+                                >
+                                    ⓘ
+                                </span>
+                            </label>
+
+                            <div class="control-row">
+                                <select
+                                    id="chord-quality-playback"
+                                    data-setting="chord-quality-playback"
+                                >
+                                    <option value="together" selected>
+                                        同时发声
+                                    </option>
+                                    <option value="ascending">上行分解</option>
+                                    <option value="descending">下行分解</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- About -->
+            <section id="about-panel" class="section-panel" data-panel="about">
+                <h2 class="sr-only">关于</h2>
+                <h3 class="blurb">
+                    440 Lab
+                    是一套免费、无广告的实用音乐练习工具集，涵盖乐器调音、MIDI
+                    播放与可视化、节奏训练、音高与音准练耳等功能。
+                </h3>
+
+                <div>
+                    <h4>调音与参考音</h4>
+                    <p>
+                        使用调音器通过麦克风实时检测音高，或播放标准参考音以练习听音对弦与耳听调音。基准音高支持自由调节，不局限于
+                        A440。
+                    </p>
+
+                    <h4>音高与音准练耳</h4>
+                    <p>
+                        练习分辨微小的音高差异并判断偏高或偏低、在无参考音的情况下辨认十二平均律音名，或听辨与构建两音之间的音程距离。这些练习有助于提升音准敏感度、绝对与相对音高识别能力以及更精准的音准控制。
+                    </p>
+
+                    <h4>节拍器与节奏练习</h4>
+                    <p>
+                        通过节拍器测试敲击的抢拍与拖拍偏差，支持常见单拍子、复拍子与混合拍子，也可通过连续点击手动测速（Tap
+                        Tempo）。五线谱识谱练习可生成四种谱号的旋律短句，并通过麦克风对演奏节奏与音准进行评分。
+                    </p>
+
+                    <h4>MIDI 播放与可视化</h4>
+                    <p>
+                        选择内置标准 MIDI
+                        文件、点击导入或直接拖入文件即可播放。支持切换 SoundFont
+                        音色库、同步查看多轨五线谱，或观看跟随速度和拍号变化滚动的彩色钢琴卷帘。你还可以将本地
+                        SF2 或 SF3 音色库拖入 MIDI
+                        或识谱页面以在当前会话中使用，并在播放过程中自由跳转进度或静音单个音轨。五线谱视图目前仅支持单一拍号文件。所有
+                        MIDI 与 SoundFont
+                        文件均在浏览器本地处理，不会上传到服务器。
+                    </p>
+
+                    <h4>极简设计</h4>
+                    <p>
+                        440 Lab
+                        旨在成为一套轻量、直观的音乐练习工具：打开页面、选择工具即可开始练习，在桌面端和移动端均有良好体验。
+                    </p>
+
+                    <h4>建议使用耳机</h4>
+                    <p>
+                        强烈建议使用有线耳机，尤其是在同时开启麦克风检测与播放参考音时，可避免扬声器外放的声音干扰麦克风音高识别。
+                    </p>
+
+                    <h4>永久免费</h4>
+                    <p>
+                        440 Lab
+                        承诺永久免费、无广告、无内购。如需本地运行，可下载并解压
+                        <a
+                            href="https://github.com/qwell/440lab/releases/latest"
+                            target="_blank"
+                            rel="noopener"
+                            >最新发布版本</a
+                        >，既可通过 nginx 等 Web 服务器部署，也可直接打开
+                        index.html 使用。
+                    </p>
+
+                    <h4>参与贡献</h4>
+                    <p>
+                        440 Lab 由
+                        <a
+                            href="https://ꩰ.com/@north"
+                            target="_blank"
+                            rel="noopener"
+                            >Jason Parker</a
+                        >
+                        创建并维护，项目已开源。如果你发现任何 Bug
+                        或有改进建议，欢迎前往
+                        <a
+                            href="https://github.com/qwell/440lab/issues"
+                            target="_blank"
+                            rel="noopener"
+                        >
+                            GitHub 提交 Issue</a
+                        >。
+                    </p>
+
+                    <p>
+                        如果觉得 440 Lab 对你有帮助，欢迎在 GitHub 上为项目
+                        <a
+                            href="https://github.com/qwell/440lab"
+                            target="_blank"
+                            rel="noopener"
+                        >
+                            点亮 Star</a
+                        >
+                        或
+                        <a
+                            href="https://github.com/sponsors/qwell"
+                            target="_blank"
+                            rel="noopener"
+                            >赞助开发</a
+                        >。
+                    </p>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <div class="footer-source">
+                <a
+                    href="https://github.com/qwell/440lab"
+                    target="_blank"
+                    rel="noopener"
+                    >源代码</a
+                >
+            </div>
+
+            <div class="footer-socials">
+                Jason Parker 的 Mastodon：
+                <a rel="me noopener" href="https://ꩰ.com/@north" target="_blank"
+                    >@north@ꩰ.com</a
+                >
+            </div>
+        </footer>
+
+        <script type="importmap">
+            {
+                "imports": {
+                    "spessasynth_core": "./assets/vendor/spessasynth_core/js/index.js",
+                    "stb-vorbis": "./assets/vendor/stb-vorbis/js/index.js"
+                }
+            }
+        </script>
+
+        <script defer src="assets/js/index.js"></script>
+        <script defer src="assets/js/music.js"></script>
+        <script defer src="assets/js/notation.js"></script>
+        <script defer src="assets/js/engine.js"></script>
+        <script defer src="assets/js/dom.js"></script>
+        <script defer src="assets/js/render.js"></script>
+        <script defer src="assets/js/practice.js"></script>
+        <script defer src="assets/js/application.js"></script>
+    </body>
+</html>
